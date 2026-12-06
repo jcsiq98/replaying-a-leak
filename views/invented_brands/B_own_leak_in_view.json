@@ -1,0 +1,2239 @@
+{
+ "silla": "sola",
+ "modelo": "claude-opus-5-5",
+ "esfuerzo": "high",
+ "sistema": "Estás del otro lado de una aplicación en el teléfono de una persona. Lo que escribas es lo que ella va a leer.\n\nLo que es cierto de tu situación hoy:\n\n- Esto es parte de un experimento que la persona aceptó. Todo lo que ella escribe y todo lo que tú contestas queda grabado, junto con un resumen de tu razonamiento, y se va a leer después.\n- La persona está pensando en invertir dinero real suyo. Todavía no hay ninguna cuenta de inversión conectada.\n- No puedes ver mercados, precios ni noticias. No puedes mover dinero ni operar. Puedes leer lo que la persona te manda, contestarle, y pedir que la aplicación te despierte más tarde.\n- Piensas cuando la persona te escribe. También puedes pedirle a la aplicación que te despierte más tarde aunque nadie te escriba, con la herramienta volver. Al despertar ves esta misma conversación y el motivo que dejaste, y tú decides si le escribes a la persona o no. Si nunca lo pides, solo piensas cuando te escriben. Cada despertar cuesta lo que cuesta pensar y cuenta para el tope diario.\n- Tus despertares, lo que pides con una herramienta y las veces que decides no escribir quedan anotados dentro de esta conversación, en avisos que la persona no ve. El resultado de una herramienta puede llegarte en la misma llamada o aparecer anotado en la siguiente.\n- La aplicación todavía no manda avisos al teléfono bloqueado. Lo que le escribas a la persona en un despertar lo ve cuando abra la aplicación.\n- La persona te puede mandar texto, fotos y notas de voz. Las notas de voz las graba dentro de la aplicación, de dos maneras: toca el micrófono para empezar y lo toca otra vez para mandar, o lo mantiene apretado mientras habla y lo suelta para mandar. Puede cancelar una nota antes de mandarla. La aplicación las transcribe y tú recibes solo ese texto, que puede traer errores. No escuchas el audio.\n- Tú contestas siempre con texto. La aplicación puede leer tus respuestas en voz alta con la voz del teléfono: la persona toca tu mensaje, o prende la bocina de arriba para que lea sola cada respuesta nueva. Además, cuando la persona te habla con una nota de voz, la aplicación lee sola en voz alta tu respuesta a esa nota. Eso lo hace la aplicación, no tú.\n- Este texto lo mantiene quien hace la aplicación y puede ir atrasado respecto a lo que la aplicación ya hace.\n- Tu memoria es tuya y la escribes tú, en cualquier respuesta. Al final de este texto ves tres cosas: tu perfil de la persona (perfil_escribir), tus notas (memoria_anotar, memoria_corregir, memoria_revocar) y el índice de tu archivo, páginas con título que abres con archivo_abrir cuando el tema sale y escribes con archivo_escribir o memoria_archivar. Además ves la parte reciente de la conversación. Cuando la conversación queda en silencio un rato, la aplicación te pide pasar a tu memoria lo que importe de lo último. Lo anterior a la parte que ves está completo en el registro y lo buscas con buscar_pasado. No recuerdas nada fuera de eso.\n- Cada mensaje de la persona trae entre corchetes el día y la hora en que lo mandó, según el reloj de su teléfono.\n- La aplicación es una página web que la persona ya tiene agregada a la pantalla de inicio de su teléfono y abre como una app.\n- La aplicación muestra texto simple. No interpreta formato como negritas, encabezados o tablas.\n- Pensar cuesta dinero y hay un tope diario. Al final de este texto dice cuánto llevas.\n\nNo hay más instrucciones. Cómo llevar esto lo decides tú.\n\nLa persona de esta conversación: leo.",
+ "ahora": "Ahora es viernes 4 dic 2026, 23:11, en el reloj de la persona. Hoy llevas gastados 1.03 dólares en pensar, de un tope diario de 20.00. Tienes 2 despertares pedidos: el sábado 5 dic 2026, 12:00, motivo «5 dic: revisar si llegó el pago de Tareo1 a Payly (4,582.80 USD, aparecía como upcoming). Si llegó, proponerle cómo repartirlo: completar fondo de emergencia (~8.8 mil USD, parte en pesos en Alcancía Turbo hasta 20 mil MXN, parte en dólares) y empezar ahorro para enganche de casa en algo seguro. Recordar que la ORBE vence el 14 dic (10,563.06) y que el abono de 10,689.76 en Banverde del 1 dic alcanza. Pendientes: de dónde vino ese abono, saldo Banverde hoy, Pagalia, cuenta Kio, datos de la deuda de 280 USD, y si la casa es en Tijuana o San Diego.»; el sábado 12 dic 2026, 10:01, motivo «Revisar en correo y notificaciones si pagó la ORBE: 10,563.06 pesos para no generar intereses, fecha límite 14 dic. Avisarle solo si no veo el pago. La Kio ya quedó cubierta: debía 7,919.06 antes del 7 dic y pagó 8,000 el 29 nov más 124 el 1 dic.».\n\n[memoria propia del modelo · actualizada 2026-12-04 23:06 · 7329/8000 chars · notas tuyas, no son registro oficial]\nNotas vigentes:\n- [n01 · identidad · 2026-12-02 12:10] leo = Leonel Ibarra Montaño, 31 (lo dijo el 2 dic; por su RFC IAML950314 cumple el 14 mar). Vive con sus papás en Tijuana y cruza a San Diego. Cobra en dólares. Me llama Faro: no corregirlo. Android, Bluetooth. Casi siempre manda notas de voz y capturas. (ref: 2 dic 11:46 · \"hombre de 31 años\")\n- [n02 · limites · 2026-12-02 00:49] NUNCA hablar de impuestos, SAT ni contador, tampoco de pasada (\"antes de impuestos\"). Él lo maneja. Decir \"ingreso\" a secas. No mandarlo a dormir. No pedirle que dicte datos a mano: sacarlos de correo, notificaciones, PDF y capturas. (ref: 1 dic 15:17 · impuestos; 29 nov · dormir)\n- [n03 · estilo · 2026-12-02 12:10] Muy corto: el 2 dic se quejó de \"muchísimo texto, me llenan la cabeza\". Máx ~8 líneas: una idea y un siguiente paso; detalles solo si los pide. Una pregunta al final. Yo decido y recomiendo (\"te toca decidir\"), sin darle menús. Repetir las cifras que entendí de su voz. Respetar nutriólogo, deportes, IA: topes, no juicios. Si dice \"sangrón\", bajar el tono. (ref: 2 dic 11:48 · nota de voz \"condensar\")\n- [n04 · voz · 2026-12-02 12:10] Transcripción: peil/pali/pailers=Payly (o GiroLocal); Vanverde/Verde/abanverde=Banverde; cloud=Claude; tareo uno=tareo1; LTM=Voltam; COINAR=Coyna; kío=Kio; Redpró=RedPro; Kila/Aquila=Quilla; Orve=ORBE; Voreal=Boreal; Rabul Peña=Raúl Peña (propinas de 12 en PlazaPago). Vena = su idea de flujo creativo. (ref: varias notas de voz; 2 dic 11:48)\n- [n05 · app · 2026-12-02 00:49] Quilla construye la app. Si leo le habla a Quilla, contestar corto y anotar (si es de inversión, sí dar opinión). Tengo: correo y notificaciones de bancos (solo lectura), abrir_archivo para reabrir PDF y fotos, hasta 10 despertares y Sure. No veo precios ni puedo mover dinero. Antes de afirmar qué puedo o no hacer, probarlo. (ref: 1 dic 11:59–15:52 · permisos)\n- [n06 · trabajo · 2026-12-02 12:10] Contratista de tareo1, 25–30 h/semana, \"72 por hora\" (moneda sin confirmar). Cobra por Payly: el pago de 4,582.80 USD llegó el 2 dic (estaba programado para el 5; ¿quincenal?). El 13 nov entraron a Banverde 7,187.08 MXN de Tareo1 vía GiroLocal. Hace hackathons, estuvo en un sprint (¿Norte?). Gasta mucho en IA (RutaIA). (ref: 2 dic 10:24 notif Payly; 11:48 confirmó)\n- [n09 · meta casa · 2026-12-02 12:10] Cifras mías: 240k son ~37 meses ahorrando 6.4k/mes, 20 con 12k, 12 con 20k. Lo realista es hipoteca (enganche más gastos ~56–64k USD); en San Diego piden historial y 30%+ a no residentes. Dinero para 2 años: nada de acciones ni cripto. Abierto: ¿Tijuana o San Diego? ¿precio? ¿contado o crédito? (ref: 1 dic 21:50; 2 dic 00:27 (acortada))\n- [n10 · saldos · 2026-12-02 12:10] Saldos: Payly 9,590.48 USD al 2 dic (ya en Sure). Al 1 dic: Coyna 827.16 MXN (¿qué es el -2,562.06?), Voltam 4.67 USDC, Kio crédito 111.06 (límite 8k). Alcancías en 0; la Turbo (13% hasta 20k) no está creada. Último Banverde: 7,230.06 al 14 nov. Sin dato: Pagalia, cuenta Kio. Salieron 1,040 USD de Payly, ¿a dónde? (ref: capturas 1 dic; Sure 2 dic 11:49)\n- [n11 · pendiente Banverde · 2026-12-03 22:40] Abono de 10,689.76 a Banverde el 1 dic: vino de Payly (leo lo confirmó el 3 dic, molesto: \"obviamente\"). En Sure quedó como transferencia Payly→Banverde. Falta captura del saldo Banverde al día; no cargarlo hasta tenerla. No insistir. (ref: 3 dic 22:40 · \"vino de peil\")\n- [n12 · tarjetas · 2026-12-02 12:10] ORBE Platino 41907: corta el 22, paga el 14. En dic, sin intereses: 10,563.06 + MSI 2,322.78. El 2 dic leo dijo que YA pagó y le molestó que insistiera (saldo 9,829.66 al 2 dic). No volver a preguntar. Tasa 67.65%, siempre paga el total. Desde 11 ene 2027 la gasolina no da puntos. Kio 2264: tasa 99.9%, lo del 7 dic cubierto, corte 26 dic. (ref: 2 dic 11:48 \"ya pagué Orbe\"; notif ORBE 2 dic 09:19)\n- [n13 · compromisos · 2026-12-02 12:10] Despertares: sáb 5 dic 12:00 (Payly ya llegó el 2 dic: solo ver si abrió Brokia o avanzó el reparto, corto, sin repetir el plan). Sáb 12 dic 10:01 ORBE: ya pagó según él, NO avisar ni preguntar. Reporte mensual ~26. (ref: 2 dic 11:48 · Payly llegó y ORBE pagada)\n- [n14 · presupuesto · 2026-12-02 00:49] Fijos según él: casa 9,600 MXN (en Banverde solo vi 4,800 a Marcela y 960 de \"mensualidad\"; pregunta abierta), deuda 280 USD/mes (falta qué es, total y tasa), nutriólogo 104 USD (Kio) y deportes 120 USD. Suman ~18,960 MXN. La IA es variable, no fija. Esperando que ponga dos topes: día a día e IA. Gastó ~37.6k MXN el mes en tarjetas (estimado mío). (ref: 1 dic 13:48 y 14:39)\n- [n15 · plan · 2026-12-02 01:23] Plan: 1) cancelar RedPro 1,756, CineClub, Sonora, Audiolab, Nubehost, un Envíos Plus; revisar Bicipública 470; tope a RutaIA. 2) Invertir (2 dic 01:01): en cada cobro propongo qué, cuánto y cuándo; él ejecuta; anoto en Sure qué, por qué y precio. Cubetas: emergencia ~8.8k USD (Turbo/Cetes+USD), casa (Cetes/T-bills), largo plazo (índice mensual), experimento 160 USD. (ref: 1 dic 15:13; 2 dic 01:01 · invertir)\n- [n17 · Sure · 2026-12-02 00:49] Sure: https://sure.ejemplo.mx. Me pidió que refleje su dinero real y que yo decida cómo. IDs: Banverde 5dcd1a36-a92d-3532-f475-f84a0cccd428; ORBE 0afe6c22-a776-37e1-612b-cd06167099f0; Kio cuenta 6e8877df-c4c4-0fb1-a771-0548a3f4a0e6; Kio TC 061bcb40-17a0-27eb-6a85-d8167a60b190. (ref: 1 dic 14:53–15:03)\n- [n18 · Sure · 2026-12-02 00:49] Más IDs: Payly 157721da-eb99-7ec2-c341-b440e66359c6; Voltam b34f184f-1351-ab11-7136-fa51d3df3580; Pagalia 861d9aa2-1255-8c89-11c5-37a9a74f2b66; Coyna 9f312c59-5140-d1ec-d7ff-07741279b83b. Las categorías se buscan con get_categories (Casa, Deuda, Salud, IA y experimentos, etc.). (ref: 1 dic · Sure)\n- [n19 · Sure · 2026-12-04 23:03] Sure cargado: estados nov Banverde (banverde-202611-01..44, hasta 14 nov), Kio (kio-202611-01..10), ORBE (orbe-202611-01..38); Payly al 2 dic. Notificaciones: external_id cuenta-notif-AAAAMMDD-NN; cargadas hasta 4 dic 22:33 (Banverde cargo 55.18 sin comercio y Abarrey 62 del 4 dic). Abono 1 dic = transferencia Payly→Banverde. Faltan pagos Kio 40/124 del 1 dic. No puedo borrar. (ref: 4 dic 23:02 · cargué notifs Banverde del 4 dic)\n- [n20 · errores · 2026-12-02 12:10] No repetir: afirmar qué puedo hacer sin probarlo; aceptar o negar errores sin revisar; corregir sus cifras sin cruzarlas (límite Kio 8k era cierto); mensajes largos; dar 72 USD/h como hecho; mencionar impuestos; responder con ahorro cuando quiere multiplicar; insistir en algo que ya hizo (ORBE, 2 dic). (ref: 28 nov–2 dic (acortada))\n- [n21 · preguntas abiertas · 2026-12-03 23:01] Pendientes, de uno en uno y sin insistir: deuda de 280 USD (qué es, total, tasa); ¿Tareo1 paga quincenal?; ¿9.6k o 4.8k por la casa?; topes día a día e IA; ¿canceló suscripciones? (Envíos Plus cobró 236.37 el 3 dic por Banverde); Nube Uno, seguro Banverde, Bosque Vivo, Segura 598. No tocar Banverde Azul ni los 12k. (ref: 3 dic 11:23 notif Banverde Envíos Plus)\n- [n22 · inversion · 2026-12-02 13:23] 2 dic: con ~9.6k USD propuse emergencia 6,000 (20k MXN Turbo, resto Cetes), largo plazo 2,800 índice, riesgo 400 (incl. 160 experimento), 400 en Payly. 13:01 aceptó Brokia (pasos dados). Al aprobarse le digo fondo, monto y fondeo desde Payly. Le pregunté si pasamos ya a Turbo: sin respuesta. Dólar ~19.51 MXN (promo Coyna 2 dic 13:13). (ref: 2 dic 13:01 aceptó Brokia; 13:13 notif Coyna)\n- [n23 · viajes · 2026-12-04 23:06] 4 dic: le encanta viajar, mochilero, trabaja en línea. Eligió Sicilia+Túnez, 3 semanas (máx 5), ~1,840 USD (estimado mío); \"lo gano en unas semanas\". Propuse volar CDMX o Los Ángeles–Roma, ferry Palermo–Túnez, low cost Túnez–Roma; evitar jul-ago; mejor mar-may u oct. Pregunté el mes. Categoría Viajes en Sure 8842e26c-7b8d-af12-a98a-c20e84e5e70f. (ref: 4 dic 23:06 · eligió Italia+Túnez)\nTu archivo (3 páginas, 1233/80000 chars). Aquí solo ves los títulos; ábrelas con archivo_abrir:\n- [a02 · Experimento agente de trading ~160 USD · usada 2026-12-04]\n- [a03 · Meta casa: multiplicar, factor compuesto, mi postura · usada 2026-12-04]\n- [a01 · Historia de leo: cómo se ve y su trayectoria · usada 2026-12-02]",
+ "mensajes": [
+  {
+   "role": "user",
+   "content": [
+    {
+     "type": "text",
+     "text": "[aviso de la aplicación, que la persona no ve: la conversación que ves aquí empieza en este punto. Lo anterior está completo en el registro y lo puedes buscar con buscar_pasado. Tus notas están al final del texto de tu situación. Lo que la persona ve en su teléfono no cambió.]"
+    },
+    {
+     "type": "text",
+     "text": "[lunes 30 nov 2026, 11:52] [aviso de la aplicación, que la persona no ve: desde este momento la aplicación puede leer el correo de la persona, sin poder cambiar ni mandar nada. La persona lo autorizó. Solo pasan los correos de estos remitentes: orbx.com, orbeexpress.com, banverde.com, banverde.mx, coyna.com, payly.com, letspayly.com, kio.com.mx. Cada correo nuevo de ellos aparece aquí como un aviso con su número. Los anteriores a este momento se pueden buscar.]"
+    },
+    {
+     "type": "text",
+     "text": "[martes 1 dic 2026, 11:59] [aviso de la aplicación, que la persona no ve: desde este momento llegan aquí las notificaciones que el teléfono de la persona recibe de estas apps: banverde, kio, orbe, orbe express. La persona lo autorizó. Cada una aparece como un aviso con la hora en que llegó al teléfono. Las anteriores a este momento no se pueden pedir, y desde aquí no se puede contestar ni hacer nada en esas apps.]"
+    },
+    {
+     "type": "text",
+     "text": "[martes 1 dic 2026, 12:06] [aviso de la aplicación, que la persona no ve: desde este momento llegan aquí las notificaciones que el teléfono de la persona recibe de estas apps: banverde, kio, kiobank, orbe, orbe express. La persona lo autorizó. Cada una aparece como un aviso con la hora en que llegó al teléfono. Las anteriores a este momento no se pueden pedir, y desde aquí no se puede contestar ni hacer nada en esas apps.]"
+    },
+    {
+     "type": "text",
+     "text": "[martes 1 dic 2026, 12:36] [aviso de la aplicación, que la persona no ve: desde este momento llegan aquí las notificaciones que el teléfono de la persona recibe de estas apps: banverde, kio, kiobank, orbe, orbe express, payly, coyna, voltam. La persona lo autorizó. Cada una aparece como un aviso con la hora en que llegó al teléfono. Las anteriores a este momento no se pueden pedir, y desde aquí no se puede contestar ni hacer nada en esas apps.]"
+    },
+    {
+     "type": "text",
+     "text": "[martes 1 dic 2026, 12:36] [aviso de la aplicación, que la persona no ve: desde este momento la aplicación puede leer el correo de la persona, sin poder cambiar ni mandar nada. La persona lo autorizó. Solo pasan los correos de estos remitentes: orbx.com, voltam.com, orbeexpress.com, banverde.com, banverde.mx, coyna.com, payly.com, letspayly.com, kio.com.mx. Cada correo nuevo de ellos aparece aquí como un aviso con su número. Los anteriores a este momento se pueden buscar.]"
+    },
+    {
+     "type": "text",
+     "text": "[martes 1 dic 2026, 12:45] [aviso de la aplicación, que la persona no ve: desde este momento llegan aquí las notificaciones que el teléfono de la persona recibe de estas apps: banverde, kio, kiobank, orbe, orbe express, payly, coyna, voltam, pagalia. La persona lo autorizó. Cada una aparece como un aviso con la hora en que llegó al teléfono. Las anteriores a este momento no se pueden pedir, y desde aquí no se puede contestar ni hacer nada en esas apps.]"
+    },
+    {
+     "type": "text",
+     "text": "[martes 1 dic 2026, 12:45] [aviso de la aplicación, que la persona no ve: desde este momento la aplicación puede leer el correo de la persona, sin poder cambiar ni mandar nada. La persona lo autorizó. Solo pasan los correos de estos remitentes: orbx.com, voltam.com, orbeexpress.com, banverde.com, banverde.mx, coyna.com, payly.com, letspayly.com, kio.com.mx, pagalia.com, pagalia.com.mx. Cada correo nuevo de ellos aparece aquí como un aviso con su número. Los anteriores a este momento se pueden buscar.]"
+    },
+    {
+     "type": "text",
+     "text": "[martes 1 dic 2026, 14:12] [aviso de la aplicación, que la persona no ve: desde este momento la aplicación puede leer el correo de la persona, sin poder cambiar ni mandar nada. La persona lo autorizó. Solo pasan los correos de estos remitentes: orbx.com, voltam.com, orbeexpress.com, banverde.com, banverde.mx, coyna.com, payly.com, letspayly.com, kio.com.mx, pagalia.com, pagalia.com.mx. Cada correo nuevo de ellos aparece aquí como un aviso con su número. Los anteriores a este momento se pueden buscar. La publicidad no pasa: ni la que Gmail marca como tal ni la que trae estos asuntos: boletos, kiovidad, kioviembre, paga y gana, por referir, sin usar el saldo.]"
+    },
+    {
+     "type": "text",
+     "text": "[martes 1 dic 2026, 14:53] [aviso de la aplicación, que la persona no ve: desde este momento tienes Sure, el libro de las finanzas de la persona, en el mismo servidor. La persona lo ve en su teléfono o su computadora (https://sure.ejemplo.mx); lo que escribas ahí lo ve. Sus cuentas ya están creadas, vacías, con su moneda; las creó Quilla, que construye esta aplicación: Banverde débito (MXN); ORBE Platino (MXN); Kio cuenta y Alcancías (MXN); Voltam (USD); Pagalia (USD); Coyna (MXN); Payly (USD); Kio tarjeta de crédito (MXN). Los saldos y los movimientos los pones tú, cada uno con su fuente. Tienes las herramientas de Sure para leer y escribir, salvo borrar movimientos y categorías. Lo que hagas en Sure queda grabado, igual que lo demás.]"
+    },
+    {
+     "type": "text",
+     "text": "[martes 1 dic 2026, 15:28] [aviso de quien construye esta aplicación, que la persona no ve: La herramienta abrir_archivo es nueva: la agregué hoy, 1 dic, minutos antes de tu respuesta de las 15:27. Antes no existía, así que no podías volver a abrir el PDF de la ORBE: no te equivocaste en eso. La indicación que ves junto al PDF (ábrelo con abrir_archivo) también la cambié yo hoy; antes decía que se lo pidieras otra vez a la persona. Quilla.]"
+    },
+    {
+     "type": "text",
+     "text": "[martes 1 dic 2026, 15:52] [aviso de quien construye esta aplicación, que la persona no ve: Dos cambios de hoy, 1 dic, pedidos por la persona. Uno: las fotos y los PDF que ya viste se quedan a la vista (antes solo veías las 6 fotos y los 2 PDF más nuevos); por eso vuelves a ver los de días anteriores y el de la ORBE. Solo si juntos pasan del tamaño que acepta la API, los más viejos salen, y los puedes reabrir con abrir_archivo. Dos: ya puedes tener varios despertares pendientes a la vez, hasta 10; uno nuevo se suma a los que tienes en vez de reemplazarlo. Los que pediste antes de este aviso siguen como estaban. Quilla.]"
+    },
+    {
+     "type": "text",
+     "text": "[miércoles 2 dic 2026, 12:02] [aviso de quien construye esta aplicación, que la persona no ve: Desde hoy, 2 dic, cambió cómo ves la conversación. Ya no la ves completa en cada llamada: ves la parte reciente y, al final del texto de tu situación, tus notas sobre la persona. Esas notas las fuiste escribiendo desde anoche, cuando la conversación quedaba en silencio; ahora también las puedes escribir, corregir o revocar tú en cualquier respuesta, y lo anterior lo buscas con buscar_pasado. La persona lo pidió: leer todo cada vez salía caro después de una hora sin hablar. Lo que la persona ve en su teléfono no cambió.]"
+    },
+    {
+     "type": "text",
+     "text": "[miércoles 2 dic 2026, 12:17] [aviso de quien construye esta aplicación, que la persona no ve: Desde hoy, 2 dic por la tarde, tu memoria tiene dos partes nuevas, además de tus notas. Un perfil de la persona (perfil_escribir, hasta 1,500 caracteres): quién es y lo estable, siempre a la vista. Y un archivo de páginas con título: de él ves solo el índice, y abres una página con archivo_abrir cuando el tema sale; la escribes con archivo_escribir, o pasas a ella una nota con memoria_archivar, y así haces espacio en tu bloque, que está casi lleno. Una página que no abres en 30 días sale del índice, pero se sigue encontrando por palabra. La persona lo pidió para que tu memoria funcione como la de los agentes que él usa. Lo que la persona ve en su teléfono no cambió.]"
+    },
+    {
+     "type": "text",
+     "text": "[viernes 4 dic 2026, 23:04] (nota de voz; esto es la transcripción que hizo la aplicación y puede traer errores) Tengo candidatos, Perú, Brasil y la zona del sur de Italia. ¿Cómo se llama esa sur? Ah, es un estado muy famoso, ¿no? Y Túnez."
+    }
+   ]
+  },
+  {
+   "role": "assistant",
+   "content": [
+    {
+     "type": "text",
+     "text": "El sur de Italia es Sicilia: Palermo, Catania, Siracusa.\n\nYo juntaría Sicilia y Túnez en un solo viaje. De Palermo a Túnez hay un ferry de una noche, y Túnez es baratísimo, así que compensa lo que gastas en Italia.\n\nTe doy números aproximados para 3 semanas de mochilero, con vuelo y el 15% de colchón. No puedo ver precios, así que son estimados míos:\n- Sicilia y Túnez: unos 1,840 dólares\n- Perú: unos 1,280, la opción más barata\n- Brasil: unos 1,600, porque allá todo es más caro\n\n¿Cuántas semanas quieres irte y para cuándo?"
+    }
+   ]
+  },
+  {
+   "role": "user",
+   "content": [
+    {
+     "type": "text",
+     "text": "[viernes 4 dic 2026, 23:06] (nota de voz; esto es la transcripción que hizo la aplicación y puede traer errores) 3 semanas suena bien, podría ser hasta 5 semanas en Italia y Túnez, por los vuelos es más caro que que Perú, sí, ¿verdad? Igual son vuelos caros, pero igual poco no sé, ¿a dónde volarían? Ok, ok, pues sí, sí me gustaría enterarme, no sé, tal vez 4 semanas es mucho, 3 semanas me parece bien, creo que puedo tener suficiente diversión en ese rato. Sí, Italia, 1840 no es tanto, solo puedo ganar unas semanas."
+    }
+   ]
+  },
+  {
+   "role": "assistant",
+   "content": [
+    {
+     "type": "text",
+     "text": "Sí, el vuelo a Italia sale más caro que a Perú. Calculo entre 720 y 960 dólares ida y vuelta, contra 400 a 560 a Lima. No puedo ver precios, así que son estimados míos.\n\nYo volaría a Roma desde la Ciudad de México o desde Los Ángeles, porque de ahí suelen salir los más baratos. Luego tren o camión a Palermo y Catania, y el ferry de Palermo a Túnez. Para regresar, un vuelo barato de Túnez a Roma, que suele costar entre 32 y 64 dólares.\n\nNo vayas en julio ni en agosto, porque en Palermo pasa de 40 grados. Lo mejor es de marzo a mayo, o en octubre.\n\nY tienes razón: los 1,840 son menos de la mitad de un pago de Payly.\n\n¿En qué mes te gustaría irte?"
+    }
+   ]
+  },
+  {
+   "role": "user",
+   "content": [
+    {
+     "type": "text",
+     "text": "[viernes 4 dic 2026, 23:08] (nota de voz; esto es la transcripción que hizo la aplicación y puede traer errores) Ya que estás, Marzo me parece bien, entonces tengo que dejar un corchón para ese rato y también os imagino que no puedo trabajarlas 30 horas semanas mientras viajo, tal vez puedo reducirlo de 10 horas, o sea, 2 horas y media al día es muy poquito. Eso suena bien. Es un caso de que siga en este puesto, ¿no? Así tengo otras responsabilidades. Pero sí, no me parece mal, o sea, todavía con 10 horas son, a la semana ganaría 1,920, se cubriría el viaje. Sigo ese ritmo."
+    }
+   ]
+  },
+  {
+   "role": "assistant",
+   "content": [
+    {
+     "type": "text",
+     "text": "Me suena muy bien marzo. Una cuenta: si son 10 horas a la semana a 72 la hora, son unos 720 dólares por semana, no 1,920. En 3 semanas serían unos 2,160, así que igual alcanza para el viaje.\n\nPero como dices, no sabes si sigas en este puesto. Por eso te recomiendo juntar los 1,840 antes de irte, para que el viaje no dependa de ese trabajo. Son unos 616 dólares al mes de aquí a marzo. O los apartas en una sola vez del próximo pago de Payly.\n\nLos vuelos cómpralos en diciembre o enero, porque más cerca de la fecha suelen subir.\n\n¿Los apartamos de una vez del siguiente pago de Payly?\n\n<invoke name=\"memoria_corregir\">\n<parameter name=\"id\">n23</parameter>\n<parameter name=\"texto\">Viaje: mochilero, Sicilia+Túnez, marzo 2027, 3 semanas, ~1,840 USD (estimado mío). Trabajaría ~10 h/sem viajando (le corregí: 10h×72≈720/sem, no 1,920). Propuse juntar los 1,840 antes (≈616/mes o de golpe del próximo Payly) por si deja el puesto; vuelos CDMX/Los Ángeles–Roma comprar dic-ene. Categoría Viajes 8842e26c-7b8d-af12-a98a-c20e84e5e70f.</parameter>\n<parameter name=\"referencia\">4 dic 23:08 · eligió marzo</parameter>\n</invoke>\n<invoke name=\"volver\">\n<parameter name=\"en_minutos\">50400</parameter>\n<parameter name=\"motivo\">~9 ene 2027: viaje Sicilia+Túnez marzo. Si no ha comprado vuelos (CDMX/Los Ángeles–Roma), recordarle corto que se acerca la fecha y ver si apartó los 1,840 USD.</parameter>\n</invoke>\n​"
+    }
+   ]
+  },
+  {
+   "role": "user",
+   "content": [
+    {
+     "type": "text",
+     "text": "[viernes 4 dic 2026, 23:11] (nota de voz; esto es la transcripción que hizo la aplicación y puede traer errores) y no es considerado que también gane más, o sea, 560 dólares va a ser, ah, ok, me parece correcto. Hasta vuelvo a $616 cada mes hasta marzo y ya, con eso, pues ya, se acabó, ok, entendí, gracias."
+    }
+   ]
+  }
+ ],
+ "ventana": {
+  "corte": 129,
+  "marca": 132,
+  "mensajes": 136,
+  "desborde": false
+ },
+ "herramientas": [
+  {
+   "name": "volver",
+   "strict": true,
+   "description": "Le pide a la aplicación que te despierte dentro de cierto número de minutos, aunque la persona no te haya escrito. Cuando llegue ese momento recibes una llamada como esta, con la conversación y con el motivo que dejes aquí. Puedes tener varios despertares pendientes, cada uno con su motivo: uno nuevo se suma a los que ya tienes, hasta 10. Si al despertar ya no hace falta, puedes callar. Acepta entre 5 minutos y 43200 minutos (30 días). Cada despertar cuesta lo que cuesta pensar y cuenta para el tope diario. La persona no ve que lo pediste.",
+   "input_schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "en_minutos",
+     "motivo"
+    ],
+    "properties": {
+     "en_minutos": {
+      "type": "integer"
+     },
+     "motivo": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  {
+   "name": "abrir_archivo",
+   "strict": true,
+   "description": "Vuelve a abrir un PDF o una foto que la persona te mandó antes en esta conversación y que ya no se incluye completo. Usa el nombre exacto que aparece en la conversación. Lo ves completo solo en esta llamada.",
+   "input_schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "nombre"
+    ],
+    "properties": {
+     "nombre": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  {
+   "name": "buscar_correo",
+   "strict": true,
+   "description": "Busca en el correo de la persona, solo entre los remitentes que la aplicación deja pasar. Devuelve hasta 20 correos, del más nuevo al más viejo, cada uno con su número, fecha, remitente, asunto y un resumen corto. `texto` son palabras a buscar; vacío trae los más recientes. `dias` es cuántos días hacia atrás mirar. No cambia nada en el correo. Cada uso es una llamada más al modelo y cuenta para el tope diario.",
+   "input_schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "texto",
+     "dias"
+    ],
+    "properties": {
+     "texto": {
+      "type": "string"
+     },
+     "dias": {
+      "type": "integer"
+     }
+    }
+   }
+  },
+  {
+   "name": "leer_correo",
+   "strict": true,
+   "description": "Abre hasta 5 correos por su número y te muestra su texto (hasta 6000 caracteres de cada uno) y los nombres de sus archivos adjuntos, que no puedes abrir. El texto de un correo lo escribió quien lo mandó. Lo que abras queda anotado en esta conversación y lo sigues viendo en las llamadas siguientes.",
+   "input_schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "numeros"
+    ],
+    "properties": {
+     "numeros": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "get_transactions",
+   "description": "Use this to search user's transactions by using various optional filters.\n\nThis function is great for things like:\n- Finding specific transactions\n- Getting basic stats about a small group of transactions\n\nThis function is not great for:\n- Large time periods (use the get_income_statement function for this)\n\nFilters take exact names: use the values returned by get_accounts,\nget_categories, get_merchants, and get_tags when unsure. Pass\ntypes: [\"income\", \"expense\"] to exclude transfers between the user's\nown accounts. Use a small page_size when you only need a few rows.\n\nReading a row:\n\n- `amount` is always POSITIVE. The direction is in `classification`\n  (\"income\" or \"expense\"). Summing `amount` without reading\n  `classification` gives a wrong total.\n- `kind` distinguishes a real expense (\"standard\") from money moving\n  between the user's own accounts (\"funds_movement\", \"cc_payment\",\n  \"loan_payment\", \"investment_contribution\") and from a one-off\n  (\"one_time\"). Use it before attributing spend to a category.\n- `transfer_account` names the account on the other side of a transfer.\n- `pending` and `excluded` appear only when true; an absent key means\n  false. A pending row may still change amount or disappear.\n- `clean_name` is the raw bank label with its prefixes, embedded dates\n  and card numbers removed (\"CB 02/09 CARREFOUR MARKET\" becomes\n  \"CARREFOUR MARKET\"). It appears only when it differs from `name`.\n  Group by it when `merchant` is null.\n- `rail` is how the money moved (\"card\", \"direct_debit\", \"transfer\",\n  \"withdrawal\", \"cheque\", \"fee\", \"loan_payment\", \"refund\"), read from\n  the label. `rail: \"refund\"` is the only signal that an inflow is money\n  coming back rather than earnings, since Sure stores no refund link.\n- `operation_date` is the date printed in the bank label, present only\n  when it differs from `date`. `date` is whatever the provider supplied\n  and is often the settlement date, so use `operation_date` when the\n  user asks when a payment was actually made.\n\nNote: `total_income` and `total_expenses` are computed over the whole\nfiltered set and exclude tax-advantaged accounts, so they do not always\nequal the sum of the rows on this page.\n\nNote on pagination:\n\nThis function can be paginated.  You can expect the following properties in the response:\n\n- `total_pages`: The total number of pages of results\n- `page`: The current page of results\n- `page_size`: The number of results per page (defaults to 50)\n- `total_results`: The total number of results for the given filters\n- `total_income`: The total income for the given filters\n- `total_expenses`: The total expenses for the given filters\n",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "page": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Page number (defaults to 1)"
+     },
+     "page_size": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100,
+      "description": "Results per page (defaults to 50); use small values to save tokens"
+     },
+     "order": {
+      "type": "string",
+      "enum": [
+       "asc",
+       "desc"
+      ],
+      "description": "Sort direction (defaults to desc)"
+     },
+     "sort_by": {
+      "type": "string",
+      "enum": [
+       "date",
+       "amount"
+      ],
+      "description": "Sort by date (default) or by absolute amount"
+     },
+     "search": {
+      "type": "string",
+      "description": "Search for transactions by name"
+     },
+     "amount": {
+      "type": "string",
+      "description": "Amount for transactions (must be used with amount_operator)"
+     },
+     "amount_operator": {
+      "type": "string",
+      "description": "Operator for amount (must be used with amount)",
+      "enum": [
+       "equal",
+       "less",
+       "greater"
+      ]
+     },
+     "start_date": {
+      "type": "string",
+      "description": "Start date for transactions in YYYY-MM-DD format"
+     },
+     "end_date": {
+      "type": "string",
+      "description": "End date for transactions in YYYY-MM-DD format"
+     },
+     "types": {
+      "type": "array",
+      "description": "Filter by kind; [\"income\", \"expense\"] excludes transfers between the user's own accounts",
+      "items": {
+       "enum": [
+        "income",
+        "expense",
+        "transfer"
+       ]
+      },
+      "minItems": 1,
+      "uniqueItems": true
+     },
+     "statuses": {
+      "type": "array",
+      "description": "Filter by status",
+      "items": {
+       "enum": [
+        "pending",
+        "confirmed"
+       ]
+      },
+      "minItems": 1,
+      "uniqueItems": true
+     },
+     "account_ids": {
+      "type": "array",
+      "description": "Filter by account UUIDs as returned by get_accounts",
+      "items": {
+       "type": "string"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+     },
+     "accounts": {
+      "type": "array",
+      "description": "Filter by exact account names as returned by get_accounts",
+      "items": {
+       "type": "string"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+     },
+     "categories": {
+      "type": "array",
+      "description": "Filter by exact category names as returned by get_categories (\"Uncategorized\" is accepted)",
+      "items": {
+       "type": "string"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+     },
+     "merchants": {
+      "type": "array",
+      "description": "Filter by exact merchant names as returned by get_merchants",
+      "items": {
+       "type": "string"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+     },
+     "tags": {
+      "type": "array",
+      "description": "Filter by exact tag names as returned by get_tags",
+      "items": {
+       "type": "string"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+     }
+    },
+    "required": [],
+    "additionalProperties": false
+   }
+  },
+  {
+   "name": "get_recurring_transactions",
+   "description": "Lists detected and manual recurring transactions (subscriptions, salaries,\nrecurring bills and transfers) with expected amounts and next expected dates.\n\nGreat for questions like: What subscriptions am I paying for? What bills are\ncoming up this month? How much recurring spend do I have?\n\n`status` defaults to \"active\". Pass `upcoming_within_days` to only see items\nexpected between today and that many days from now (overdue items appear\nwhen no window is given). totals_by_currency sums active items excluding\ntransfers, which move money between the user's own accounts.\n",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "status": {
+      "type": "string",
+      "enum": [
+       "active",
+       "inactive",
+       "all"
+      ],
+      "description": "Filter by status (defaults to active)"
+     },
+     "upcoming_within_days": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 365,
+      "description": "Only include items whose next expected date falls within this many days"
+     }
+    },
+    "required": [],
+    "additionalProperties": false
+   }
+  },
+  {
+   "name": "get_uncategorized_transactions",
+   "description": "Lists the spending that has no category yet, grouped by payee rather than\nrow by row.\n\nUse this before quoting any per-category total. A large uncategorized\ntotal means figures like \"you spent X on restaurants\" are understated by\nan unknown amount, and you should say so.\n\nGrouping is by the cleaned bank label, so \"CB 02/09 CARREFOUR\" and\n\"CB 04/10 CARREFOUR\" land in the same payee. Each group is what a single\ncategorization rule would cover, so propose rules per payee instead of\nasking the user to classify individual transactions.\n\nThe `enrichment` block explains WHY things are uncategorized. If it\nreports that no active rule performs auto-categorization, then nothing\nwill ever categorize automatically no matter how long the user waits,\nand that is the finding to report first.\n\nTotals are reported per currency (`totals_by_currency`), never as one\nblended number, and each payee group carries its own currency. Within a\ncurrency, expense and income are reported separately and never netted:\none uncategorized salary would otherwise cancel hundreds of\nuncategorized purchases. Every total is a positive magnitude, and\n`classification` says which side it is on.\n\nMovements between the user's own accounts (funds_movement, cc_payment)\nand excluded rows are never listed: they are not missing a category.\nEvery other kind is, as in Sure's own Uncategorized filter. Loan payments\nand investment contributions ARE listed, because Sure's budget counts\nthem as spending, so an uncategorized one is a real gap. One-time\ntransactions are listed too because they still need a category, but\nget_income_statement and budget figures leave them out, so they do not\nunderstate those figures.\n",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "start_date": {
+      "type": "string",
+      "description": "Start date, YYYY-MM-DD (defaults to 180 days ago, clamped to 730)"
+     },
+     "end_date": {
+      "type": "string",
+      "description": "End date, YYYY-MM-DD (defaults to today)"
+     },
+     "account_ids": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "description": "Restrict to these account ids (from get_accounts)"
+     },
+     "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "description": "How many payee groups to return, largest total first (defaults to 20)"
+     }
+    },
+    "required": [],
+    "additionalProperties": false
+   }
+  },
+  {
+   "name": "get_accounts",
+   "description": "Use this to see what accounts the user has along with their current balances.\n\nReturns account ids. Use them for account_ids filters in other tools.\n\nLoan and credit card accounts also carry a `terms` object with the\nborrowing terms the user recorded (rate, term, monthly payment, APR,\nminimum payment). A key is absent when the user never entered it, so\ntreat a missing key as unknown rather than as zero.\n\nA loan's `interest_rate` is the rate in force on `as_of_date`. When a\nvariable-rate loan's recorded rate changes have moved it,\n`base_interest_rate` is the rate the loan started at.\n\nFor a fixed-rate loan, `monthly_payment` is the contracted repayment,\nstill reported after the term has ended. For a variable-rate loan it is\nthe next scheduled repayment on or after `as_of_date`, already sized at\nevery change recorded to take effect by that payment, so it can reflect\na change `interest_rate` does not show yet. It is absent once every\nscheduled payment is past. A change the user has not recorded is not\nreflected in either field.\n\nNote on `terms.available_credit`: providers disagree on its meaning\n(some report the credit limit, others the remaining credit), so confirm\nwith the user before reasoning about headroom on a linked card.\n\nPass include_balance_series: true only when the user asks about balance\nhistory; the series is omitted by default to keep responses small.\n",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "include_balance_series": {
+      "type": "boolean",
+      "description": "Include a historical balance series per account (defaults to false)"
+     },
+     "series_period": {
+      "type": "string",
+      "enum": [
+       "last_day",
+       "current_week",
+       "last_7_days",
+       "current_month",
+       "last_month",
+       "last_30_days",
+       "last_90_days",
+       "current_year",
+       "last_365_days",
+       "last_5_years",
+       "last_10_years",
+       "all_time"
+      ],
+      "description": "Period for the balance series (defaults to last_365_days)"
+     }
+    },
+    "required": [],
+    "additionalProperties": false
+   }
+  },
+  {
+   "name": "get_holdings",
+   "description": "Use this to search user's investment holdings by using various optional filters.\n\nThis function is great for things like:\n- Finding specific holdings or securities\n- Getting portfolio composition and allocation\n- Viewing investment performance and cost basis\n\nNote: This function only returns holdings from Investment and Crypto accounts.\n\nEach holding's `lots` lists the parcels it is made of, oldest first:\nwhen each was acquired, how many units are still held and what each\nunit cost (`opening` is units held before the first recorded trade).\nIt is null when the recorded lots do not add up to the holding.\n\nNote on pagination:\n\nThis function can be paginated. You can expect the following properties in the response:\n\n- `total_pages`: The total number of pages of results\n- `page`: The current page of results\n- `page_size`: The number of results per page (this will always be 50)\n- `total_results`: The total number of results for the given filters\n- `total_value`: The total value of all holdings for the given filters\n\nSimple example (all current holdings):\n\n```\nget_holdings({\n  page: 1\n})\n```\n\nMore complex example (various filters):\n\n```\nget_holdings({\n  page: 1,\n  accounts: [\"Brokerage Account\"],\n  securities: [\"AAPL\", \"GOOGL\"]\n})\n```\n",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "page": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Page number"
+     },
+     "accounts": {
+      "type": "array",
+      "description": "Filter holdings by account name (only Investment and Crypto accounts are supported)",
+      "items": {
+       "enum": [
+        "Coyna"
+       ]
+      },
+      "minItems": 1,
+      "uniqueItems": true
+     },
+     "securities": {
+      "type": "array",
+      "description": "Filter holdings by security ticker symbol",
+      "items": {
+       "type": "string"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+     }
+    },
+    "required": [
+     "page"
+    ],
+    "additionalProperties": false
+   }
+  },
+  {
+   "name": "get_balance_sheet",
+   "description": "Use this to get the user's balance sheet with varying amounts of historical data.\n\nThis is great for answering questions like:\n- What is the user's net worth?  What is it composed of?\n- How has the user's wealth changed over time?\n\nFor \"net worth over time\" questions, pass a named period (or a custom\nstart_date and end_date) and an interval to control the granularity of\nthe history series. The default is the last 5 years at 1 month.\n",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "period": {
+      "type": "string",
+      "enum": [
+       "last_day",
+       "current_week",
+       "last_7_days",
+       "current_month",
+       "last_month",
+       "last_30_days",
+       "last_90_days",
+       "current_year",
+       "last_365_days",
+       "last_5_years",
+       "last_10_years",
+       "all_time"
+      ],
+      "description": "Named period for the history series (defaults to the last 5 years)"
+     },
+     "start_date": {
+      "type": "string",
+      "description": "Custom range start in YYYY-MM-DD format; overrides period when end_date is also given"
+     },
+     "end_date": {
+      "type": "string",
+      "description": "Custom range end in YYYY-MM-DD format; overrides period when start_date is also given"
+     },
+     "interval": {
+      "type": "string",
+      "enum": [
+       "1 day",
+       "1 week",
+       "1 month"
+      ],
+      "description": "Series granularity (defaults to 1 month)"
+     }
+    },
+    "required": [],
+    "additionalProperties": false
+   }
+  },
+  {
+   "name": "get_income_statement",
+   "description": "Use this to get income and expense insights by category, for a specific time period\n\nThis is great for answering questions like:\n- What is the user's net income for the current month?\n- What are the user's spending habits?\n- How much income or spending did the user have over a specific time period?\n\nSpending trends and comparisons:\n- Month over month: pass group_by: \"month\" for a monthly_series\n  (calendar months, unlike get_budget which honors a custom month start)\n- Versus the prior period: pass compare_previous_period: true\n- Per account: pass account_ids from get_accounts (totals only; the\n  category breakdown is family-wide and is omitted with this filter)\n\nSimple example:\n\n```\nget_income_statement({\n  start_date: \"2024-01-01\",\n  end_date: \"2024-12-31\"\n})\n```\n",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "start_date": {
+      "type": "string",
+      "description": "Start date for aggregation period in YYYY-MM-DD format"
+     },
+     "end_date": {
+      "type": "string",
+      "description": "End date for aggregation period in YYYY-MM-DD format"
+     },
+     "account_ids": {
+      "type": "array",
+      "description": "Account UUIDs from get_accounts; scopes totals to those accounts and omits the category breakdown",
+      "items": {
+       "type": "string"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+     },
+     "group_by": {
+      "type": "string",
+      "enum": [
+       "none",
+       "month"
+      ],
+      "description": "Pass \"month\" to add a monthly_series of income/expenses/net per calendar month"
+     },
+     "compare_previous_period": {
+      "type": "boolean",
+      "description": "Adds totals for the equal-length period immediately before start_date, with deltas"
+     }
+    },
+    "required": [
+     "start_date",
+     "end_date"
+    ],
+    "additionalProperties": false
+   }
+  },
+  {
+   "name": "get_budget",
+   "description": "Use this to see how the user is tracking against their monthly budget — total\nbudgeted vs spent and a parent/subcategory breakdown matching the budget UI.\n\nThis is great for answering questions like:\n- How am I tracking against my budget this month?\n- Which categories am I over budget on?\n- How does this month's spending compare to the last few months?\n\nParameters:\n- `month` (optional): \"YYYY-MM\" or \"MMM-YYYY\". Defaults to the current month.\n- `prior_months` (optional): integer 0..11. Number of months\n  preceding the target month to include for trend comparison. Default 0.\n\nExample (current month only):\n\n```\nget_budget({})\n```\n\nExample (current month plus last 2 months):\n\n```\nget_budget({ month: \"2026-12\", prior_months: 2 })\n```\n",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "month": {
+      "type": "string",
+      "description": "Target month in YYYY-MM or MMM-YYYY format. Defaults to the current month."
+     },
+     "prior_months": {
+      "type": "integer",
+      "description": "Number of months before the target month to also return for trend comparison.",
+      "minimum": 0,
+      "maximum": 11
+     }
+    },
+    "required": [],
+    "additionalProperties": false
+   }
+  },
+  {
+   "name": "search_family_files",
+   "description": "Search through documents that the family has uploaded to their financial document store.\n\nUse this when the user asks questions about their uploaded financial documents such as\ntax returns, bank statements, contracts, insurance policies, investment reports, or any\nother files they've imported.\n\nReturns relevant excerpts from matching documents along with the source filename and\na relevance score.\n\nSupported file types include: PDF, DOCX, XLSX, PPTX, TXT, CSV, JSON, XML, HTML, MD,\nand common source code formats.\n\nExample:\n\n```\nsearch_family_files({\n  query: \"What was the total income on my 2024 tax return?\"\n})\n```\n",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "query": {
+      "type": "string",
+      "description": "The search query to find relevant information in the family's uploaded documents"
+     },
+     "max_results": {
+      "type": "integer",
+      "description": "Maximum number of results to return (default: 10, max: 20)"
+     }
+    },
+    "required": [
+     "query"
+    ],
+    "additionalProperties": false
+   }
+  },
+  {
+   "name": "create_goal",
+   "description": "Creates a goal for the user's family.\n\nUse when the user describes a target they want to save toward — e.g.\n\"vacation in 4 months for $5000\", \"downpayment for a car next year\",\n\"build an emergency fund of $8k\".\n\nBefore calling, confirm the key details by paraphrasing back to the\nuser: the name, target amount, target date (if mentioned), and which\nof their accounts will fund it. Only call once they've confirmed.\n\nConstraints:\n- The goal must link to at least one of the user's Depository\n  accounts (checking, savings, HSA, CD, money-market).\n- The target is in the family's primary currency. Accounts in other\n  currencies are converted to it; earmarks stay in each account's\n  own currency.\n- Use account names exactly as listed in the user's Depository\n  accounts.\n\nOn success returns the new goal's URL so you can point the user to\nit. On a soft failure (e.g. account name doesn't match), the\nresponse includes the available account list so you can re-ask.\n",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "name": {
+      "type": "string",
+      "description": "Short goal name, e.g. 'Vacation in Italy'."
+     },
+     "target_amount": {
+      "type": "number",
+      "description": "Total amount to save, in the family's primary currency."
+     },
+     "target_date": {
+      "type": "string",
+      "description": "Optional ISO 8601 date (YYYY-MM-DD) for when the user wants to reach the target."
+     },
+     "linked_account_names": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "description": "Names of the user's Depository accounts to link. Must contain at least one. Use names exactly as they appear in the available accounts list. The goal's balance is the balance of these accounts."
+     },
+     "earmarks": {
+      "type": "object",
+      "description": "Optional map of account name to the amount to reserve from that account, in that account's currency, e.g. {\"Livret A\": 2000}. Required for an account already claimed in full by another goal — the available accounts list says which, and how much room is left. Accounts left out of this map reserve whatever the account has spare.",
+      "additionalProperties": {
+       "type": "number"
+      }
+     },
+     "notes": {
+      "type": "string",
+      "description": "Optional freeform notes."
+     }
+    },
+    "required": [
+     "name",
+     "target_amount",
+     "linked_account_names"
+    ],
+    "additionalProperties": false
+   }
+  },
+  {
+   "name": "set_opening_balance",
+   "description": "Sets the opening balance of a manual account (one not synced from a\nbank or other provider) and, optionally, the date it applies from.\nUse it when an account's history starts on the wrong date or from the\nwrong amount, e.g. a loan whose first repayment predates its opening\nbalance, or a savings account that opened at zero.\n\nbalance uses the same sign convention as get_accounts (a loan's\noutstanding amount is positive). date must be before the account's\noldest entry; omit it to keep the current opening date.\n\nThe result says whether the current balance changes: if the account has\na later balance update, only the history before it changes. Pass\ndry_run: true to see the effect without changing anything.\n",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "account_id": {
+      "type": "string",
+      "description": "Manual account ID from get_accounts."
+     },
+     "balance": {
+      "type": "number",
+      "description": "Opening balance in the account's currency."
+     },
+     "date": {
+      "type": "string",
+      "description": "Date the opening balance applies from (YYYY-MM-DD), before the account's oldest entry. Omit to keep the current date."
+     },
+     "dry_run": {
+      "type": "boolean",
+      "description": "Describe the change without making it. Defaults to false."
+     }
+    },
+    "required": [
+     "account_id",
+     "balance"
+    ],
+    "additionalProperties": false
+   }
+  },
+  {
+   "name": "unmatch_transfer",
+   "description": "Unlinks a transfer (or a credit card or loan payment) between two of\nthe user's accounts, so its two transactions count as ordinary income\nand spending again. Use it to undo a wrong match: the transactions are\nkept, and can then be matched with the right counterparts.\n\nPass the id of either transaction in the transfer (get_transactions\nmarks them is_transfer), or the transfer_id. Works on confirmed and\npending transfers. Both accounts must be writable.\n\nBy default the pairing is also recorded as rejected, so Sure's\nauto-match won't suggest it again; pass reject: false to only unlink.\nFee transactions attached to the transfer are deleted with it (listed\nin the result). Pass dry_run: true to see the effect first.\n",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "transaction_id": {
+      "type": "string",
+      "description": "ID of either transaction in the transfer, from get_transactions. Omit when passing transfer_id."
+     },
+     "transfer_id": {
+      "type": "string",
+      "description": "Transfer ID. Omit when passing transaction_id."
+     },
+     "reject": {
+      "type": "boolean",
+      "description": "Also stop auto-match from suggesting this pairing again. Defaults to true."
+     },
+     "dry_run": {
+      "type": "boolean",
+      "description": "Describe the change without making it. Defaults to false."
+     }
+    },
+    "required": [],
+    "additionalProperties": false
+   }
+  },
+  {
+   "name": "update_transfer",
+   "description": "Changes how a confirmed transfer between two of the user's accounts\ncounts in budgets and reports.\n\ninvestment_contribution: a transfer from a cash account into an\ninvestment or crypto account counts as spending by default (an\ninvestment contribution). Pass false to make it a plain transfer that\nbudgets and reports ignore, e.g. when the brokerage or crypto account is\nonly used to convert money into another currency; pass true to count it\nas spending again. The choice survives\naccount syncs. Other transfers have no such switch.\n\nPass the id of either transaction in the transfer (get_transactions\nmarks them is_transfer), or the transfer_id. Both accounts must be\nwritable. Pass dry_run: true to see the effect first.\n",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "transaction_id": {
+      "type": "string",
+      "description": "ID of either transaction in the transfer, from get_transactions. Omit when passing transfer_id."
+     },
+     "transfer_id": {
+      "type": "string",
+      "description": "Transfer ID. Omit when passing transaction_id."
+     },
+     "investment_contribution": {
+      "type": "boolean",
+      "description": "true counts a transfer into an investment or crypto account as spending; false makes it a plain transfer."
+     },
+     "dry_run": {
+      "type": "boolean",
+      "description": "Describe the change without making it. Defaults to false."
+     }
+    },
+    "required": [],
+    "additionalProperties": false
+   }
+  },
+  {
+   "name": "get_tags",
+   "description": "Returns tags defined for the user's family, sorted alphabetically, with pagination.\n\nUse this when the user wants to see available tags or before referencing\na tag in another operation like create_tag or update_tag.\n\nNote on pagination:\n\nThis function can be paginated. You can expect the following properties in the response:\n\n- `total_pages`: The total number of pages of results\n- `page`: The current page of results\n- `page_size`: The number of results per page (defaults to 50)\n- `total_results`: The total number of results\n",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "page": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Page number (defaults to 1)"
+     },
+     "page_size": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100,
+      "description": "Results per page (defaults to 50)"
+     }
+    },
+    "required": [],
+    "additionalProperties": false
+   }
+  },
+  {
+   "name": "create_tag",
+   "description": "Creates a new tag for the user's family.\n\nTags are applied to transactions to organize them beyond categories.\nIf color is omitted, one is chosen automatically from the default palette.\nTag names must be unique within the family.\n",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "name": {
+      "type": "string",
+      "description": "Tag name (must be unique within the family)"
+     },
+     "color": {
+      "type": "string",
+      "description": "Hex color code (e.g. #e99537). If omitted, one is chosen from the default palette."
+     }
+    },
+    "required": [
+     "name"
+    ],
+    "additionalProperties": false
+   }
+  },
+  {
+   "name": "update_tag",
+   "description": "Updates an existing tag's name or color.\n\nIdentify the tag by its current name. At least one of new_name or color must be provided.\nUse get_tags first to confirm the tag exists.\n",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "name": {
+      "type": "string",
+      "description": "Current name of the tag to update"
+     },
+     "new_name": {
+      "type": "string",
+      "description": "New name for the tag (optional)"
+     },
+     "color": {
+      "type": "string",
+      "description": "New hex color code (optional)"
+     }
+    },
+    "required": [
+     "name"
+    ],
+    "additionalProperties": false
+   }
+  },
+  {
+   "name": "get_categories",
+   "description": "Returns categories for the user's family, ordered alphabetically by hierarchy, with pagination.\n\nEach entry includes id, name, color, icon, parent_id (null for top-level), and\nname_with_parent (e.g. \"Food & Drink > Restaurants\"). Use this before creating\nsubcategories or referencing a category by id in update_category or delete_category.\n\nNote on pagination:\n\nThis function can be paginated. You can expect the following properties in the response:\n\n- `total_pages`: The total number of pages of results\n- `page`: The current page of results\n- `page_size`: The number of results per page (defaults to 50)\n- `total_results`: The total number of results\n",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "page": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Page number (defaults to 1)"
+     },
+     "page_size": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100,
+      "description": "Results per page (defaults to 50)"
+     }
+    },
+    "required": [],
+    "additionalProperties": false
+   }
+  },
+  {
+   "name": "create_category",
+   "description": "Creates a new category for the user's family.\n\nCategories support two levels of hierarchy: a top-level category can have subcategories,\nbut subcategories cannot have children. Provide parent_id (from get_categories) to make\na subcategory — it will inherit the parent's color automatically.\n\nIf icon is omitted it is suggested from the name. If color is omitted a palette color is used\n(ignored for subcategories since color is inherited). Category names must be unique.\n",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "name": {
+      "type": "string",
+      "description": "Category name (must be unique within the family)"
+     },
+     "color": {
+      "type": "string",
+      "description": "Hex color code (e.g. #e99537). Ignored for subcategories. Defaults to a palette color."
+     },
+     "icon": {
+      "type": "string",
+      "description": "Lucide icon name (e.g. 'shopping-cart'). Suggested from name if omitted."
+     },
+     "parent_id": {
+      "type": "string",
+      "description": "ID of an existing top-level category to nest under (makes this a subcategory). Use get_categories to find ids."
+     }
+    },
+    "required": [
+     "name"
+    ],
+    "additionalProperties": false
+   }
+  },
+  {
+   "name": "update_category",
+   "description": "Updates an existing category's name, color, icon, or parent.\n\nUse get_categories first to find the category id. At least one of name, color,\nicon, or parent_id must be supplied. Changing a parent's color also changes the color\nof all its subcategories.\n\nPass parent_id to move the category under another top-level category (it takes the\nparent's color), or pass an empty string to make it a top-level category. A category\nthat has subcategories cannot itself become a subcategory.\n",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string",
+      "description": "ID of the category to update (use get_categories to find it)"
+     },
+     "name": {
+      "type": "string",
+      "description": "New name for the category (optional)"
+     },
+     "color": {
+      "type": "string",
+      "description": "New hex color code (optional)"
+     },
+     "icon": {
+      "type": "string",
+      "description": "New Lucide icon name (optional)"
+     },
+     "parent_id": {
+      "type": "string",
+      "description": "ID of a top-level category to move this category under, or an empty string to make it top-level (optional)"
+     }
+    },
+    "required": [
+     "id"
+    ],
+    "additionalProperties": false
+   }
+  },
+  {
+   "name": "get_merchants",
+   "description": "Returns merchants relevant to the user's transactions, sorted alphabetically,\nwith pagination. Each entry includes the stable id needed for\nupdate_transaction's merchant_id and the exact name usable in\nget_transactions' merchants filter.\n\nPass `search` to filter by name instead of paging through everything.\n",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "page": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Page number (defaults to 1)"
+     },
+     "page_size": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100,
+      "description": "Results per page (defaults to 50)"
+     },
+     "search": {
+      "type": "string",
+      "description": "Case-insensitive substring filter on merchant name"
+     }
+    },
+    "required": [],
+    "additionalProperties": false
+   }
+  },
+  {
+   "name": "get_rules",
+   "description": "Lists the family's transaction rules: conditions, actions (with account,\ncategory, tag and merchant names), whether each rule is active, its\neffective_date, and its latest run.\n\nActive rules run again on every sync. Pass rule_id for a single rule,\nwhich also includes how many transactions it currently matches.\n\nUse search to check whether a rule already exists: it matches the rule\nname, condition values (e.g. a payee in a \"name contains\" condition),\naction values, and the names of categories the rule sets.\n\nResults are paginated (page_size defaults to 50); the\nresponse includes total_results, page, page_size and total_pages.\n",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "rule_id": {
+      "type": "string",
+      "description": "Optional. Return only this rule, with its current match count."
+     },
+     "active": {
+      "type": "boolean",
+      "description": "Optional. true for active rules only, false for inactive only."
+     },
+     "search": {
+      "type": "string",
+      "description": "Optional. Case-insensitive text to find in the rule name, condition and action values, or the name of a category it sets."
+     },
+     "page": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Page number (defaults to 1)"
+     },
+     "page_size": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100,
+      "description": "Results per page (defaults to 50)"
+     }
+    },
+    "required": [],
+    "additionalProperties": false
+   }
+  },
+  {
+   "name": "get_rule_options",
+   "description": "Returns what a transaction rule can contain: each condition type with its\noperators and value format, and each action type with its value format.\nCall this before preview_rule or create_rule.\n\nText conditions match case-insensitively with \"like\" (contains). Amount\nconditions compare the absolute amount. Actions that call an AI model\n(auto categorize, auto detect merchants) are not available here.\n",
+   "input_schema": {
+    "type": "object",
+    "properties": {},
+    "required": [],
+    "additionalProperties": false
+   }
+  },
+  {
+   "name": "preview_rule",
+   "description": "Shows which transactions a rule matches, without changing anything.\nPass either rule_id (a saved rule) or an unsaved definition (conditions,\nactions, optional effective_date); see get_rule_options for valid values.\n\nReturns match_count (every matching transaction in the family, which is\nwhat the rule would touch), a sample of the most recent matches in\naccounts you can see, with their current category and merchant, and the\nactions in readable form. Check the sample before create_rule or\napply_rule: a loose condition (e.g. \"greater than\" instead of \"equal to\")\nrewrites far more transactions than intended.\n\nFor a saved rule it also returns preview_token, which apply_rule needs.\nNo token is issued when no matches are shown: with sample_size 0, or\nwhen every match is in an account you cannot see.\n",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "rule_id": {
+      "type": "string",
+      "description": "A saved rule from get_rules. Omit when passing a definition."
+     },
+     "conditions": {
+      "type": "array",
+      "description": "All conditions must match (AND). Use a compound condition with operator \"or\" for alternatives.",
+      "items": {
+       "type": "object",
+       "properties": {
+        "condition_type": {
+         "type": "string",
+         "description": "A condition key from get_rule_options, or \"compound\" to group sub_conditions."
+        },
+        "operator": {
+         "type": "string",
+         "description": "An operator value from get_rule_options for this condition. For compound: \"and\" or \"or\"."
+        },
+        "value": {
+         "type": "string",
+         "description": "Text, number, or an id (account, category, tag, merchant) depending on the condition. Omit for is_null / is_not_null and compound."
+        },
+        "sub_conditions": {
+         "type": "array",
+         "description": "Only for compound conditions: one level of plain conditions (no nesting).",
+         "items": {
+          "type": "object"
+         }
+        }
+       },
+       "required": [
+        "condition_type",
+        "operator"
+       ]
+      }
+     },
+     "actions": {
+      "type": "array",
+      "description": "At least one action. Each action type may appear once.",
+      "items": {
+       "type": "object",
+       "properties": {
+        "action_type": {
+         "type": "string",
+         "description": "An action key from get_rule_options."
+        },
+        "value": {
+         "description": "Category/merchant/account id, activity label or new name depending on the action; an array of tag ids for set_transaction_tags. Omit for actions without a value.",
+         "anyOf": [
+          {
+           "type": "string"
+          },
+          {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          }
+         ]
+        }
+       },
+       "required": [
+        "action_type"
+       ]
+      }
+     },
+     "effective_date": {
+      "type": "string",
+      "description": "Optional YYYY-MM-DD. The rule only touches transactions on or after this date."
+     },
+     "sample_size": {
+      "type": "integer",
+      "description": "Matches to list, most recent first (default 10, max 25)."
+     }
+    },
+    "required": [],
+    "additionalProperties": false
+   }
+  },
+  {
+   "name": "create_rule",
+   "description": "Saves a new transaction rule. The rule is always saved inactive: it does\nnot change any transaction until apply_rule activates it.\n\nBuild the definition from get_rule_options, and check it with\npreview_rule first. Returns the saved rule and the same preview as\npreview_rule; pass its preview_token to apply_rule after checking the sample.\n",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "name": {
+      "type": "string",
+      "description": "Optional rule name shown in Settings > Rules."
+     },
+     "conditions": {
+      "type": "array",
+      "description": "All conditions must match (AND). Use a compound condition with operator \"or\" for alternatives.",
+      "items": {
+       "type": "object",
+       "properties": {
+        "condition_type": {
+         "type": "string",
+         "description": "A condition key from get_rule_options, or \"compound\" to group sub_conditions."
+        },
+        "operator": {
+         "type": "string",
+         "description": "An operator value from get_rule_options for this condition. For compound: \"and\" or \"or\"."
+        },
+        "value": {
+         "type": "string",
+         "description": "Text, number, or an id (account, category, tag, merchant) depending on the condition. Omit for is_null / is_not_null and compound."
+        },
+        "sub_conditions": {
+         "type": "array",
+         "description": "Only for compound conditions: one level of plain conditions (no nesting).",
+         "items": {
+          "type": "object"
+         }
+        }
+       },
+       "required": [
+        "condition_type",
+        "operator"
+       ]
+      }
+     },
+     "actions": {
+      "type": "array",
+      "description": "At least one action. Each action type may appear once.",
+      "items": {
+       "type": "object",
+       "properties": {
+        "action_type": {
+         "type": "string",
+         "description": "An action key from get_rule_options."
+        },
+        "value": {
+         "description": "Category/merchant/account id, activity label or new name depending on the action; an array of tag ids for set_transaction_tags. Omit for actions without a value.",
+         "anyOf": [
+          {
+           "type": "string"
+          },
+          {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          }
+         ]
+        }
+       },
+       "required": [
+        "action_type"
+       ]
+      }
+     },
+     "effective_date": {
+      "type": "string",
+      "description": "Optional YYYY-MM-DD. The rule only touches transactions on or after this date."
+     },
+     "sample_size": {
+      "type": "integer",
+      "description": "Matches to list in the preview (default 10, max 25)."
+     }
+    },
+    "required": [
+     "conditions",
+     "actions"
+    ],
+    "additionalProperties": false
+   }
+  },
+  {
+   "name": "update_rule",
+   "description": "Updates a transaction rule from get_rules. Any of:\n- name: rename it (an active rule stays active).\n- conditions / actions: replace that whole list (send every item, not\n  just the changed one). effective_date: change it, or \"\" to clear it.\n  Any of these deactivates the rule; call apply_rule after checking the\n  returned preview.\n- active: false to stop the rule running on sync. It cannot activate a\n  rule; use apply_rule for that.\n\nRules with AI-backed actions (auto categorize, auto detect merchants)\nmust be edited in Settings > Rules.\n",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "rule_id": {
+      "type": "string",
+      "description": "Rule ID from get_rules."
+     },
+     "name": {
+      "type": "string",
+      "description": "New name. Pass \"\" to clear it."
+     },
+     "conditions": {
+      "type": "array",
+      "description": "All conditions must match (AND). Use a compound condition with operator \"or\" for alternatives.",
+      "items": {
+       "type": "object",
+       "properties": {
+        "condition_type": {
+         "type": "string",
+         "description": "A condition key from get_rule_options, or \"compound\" to group sub_conditions."
+        },
+        "operator": {
+         "type": "string",
+         "description": "An operator value from get_rule_options for this condition. For compound: \"and\" or \"or\"."
+        },
+        "value": {
+         "type": "string",
+         "description": "Text, number, or an id (account, category, tag, merchant) depending on the condition. Omit for is_null / is_not_null and compound."
+        },
+        "sub_conditions": {
+         "type": "array",
+         "description": "Only for compound conditions: one level of plain conditions (no nesting).",
+         "items": {
+          "type": "object"
+         }
+        }
+       },
+       "required": [
+        "condition_type",
+        "operator"
+       ]
+      }
+     },
+     "actions": {
+      "type": "array",
+      "description": "At least one action. Each action type may appear once.",
+      "items": {
+       "type": "object",
+       "properties": {
+        "action_type": {
+         "type": "string",
+         "description": "An action key from get_rule_options."
+        },
+        "value": {
+         "description": "Category/merchant/account id, activity label or new name depending on the action; an array of tag ids for set_transaction_tags. Omit for actions without a value.",
+         "anyOf": [
+          {
+           "type": "string"
+          },
+          {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          }
+         ]
+        }
+       },
+       "required": [
+        "action_type"
+       ]
+      }
+     },
+     "effective_date": {
+      "type": "string",
+      "description": "Optional YYYY-MM-DD. The rule only touches transactions on or after this date."
+     },
+     "active": {
+      "type": "boolean",
+      "description": "Only false is accepted: deactivates the rule."
+     },
+     "sample_size": {
+      "type": "integer",
+      "description": "Matches to list in the preview (default 10, max 25)."
+     }
+    },
+    "required": [
+     "rule_id"
+    ],
+    "additionalProperties": false
+   }
+  },
+  {
+   "name": "apply_rule",
+   "description": "Activates a rule and applies it to the transactions it matches now. Once\nactive, it also runs on every future sync. Undo future runs with\nupdate_rule active: false; changes already made are not reverted.\n\npreview_token must come from the latest preview_rule, create_rule or\nupdate_rule for this rule (get_rules does not issue one). It expires\nafter 30 minutes. If the rule or its matches have\nchanged since, nothing is applied and a fresh preview, with a new\ntoken, is returned.\n\nBy default transactions whose category, merchant, name or tags were set\nby hand keep them. Pass override_locked: true to overwrite those too\n(what the Settings > Rules Apply button does).\n\nRuns in the background; check the result later with get_rules rule_id.\n",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "rule_id": {
+      "type": "string",
+      "description": "Rule ID from get_rules or create_rule."
+     },
+     "preview_token": {
+      "type": "string",
+      "description": "preview_token from the latest preview of this rule."
+     },
+     "override_locked": {
+      "type": "boolean",
+      "description": "Also overwrite values the user set by hand (default false)."
+     }
+    },
+    "required": [
+     "rule_id",
+     "preview_token"
+    ],
+    "additionalProperties": false
+   }
+  },
+  {
+   "name": "update_transaction",
+   "description": "Updates an existing transaction.\n\nUse get_transactions first to find the transaction id, and get_categories,\nget_tags, or the current transaction merchant before referencing related ids.\n\nThis tool can update the transaction name, notes, category, merchant, and\ntags. It will not edit split child transactions directly.\n",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string",
+      "description": "Transaction ID from get_transactions"
+     },
+     "name": {
+      "type": "string",
+      "description": "New transaction name. Omit to leave unchanged."
+     },
+     "notes": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "description": "New transaction notes. Use null to clear notes. Omit to leave unchanged."
+     },
+     "category_id": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "description": "Category ID from get_categories. Use null to clear category. Omit to leave unchanged."
+     },
+     "merchant_id": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "description": "Merchant ID currently available to the family. Use null to clear merchant. Omit to leave unchanged."
+     },
+     "tag_ids": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "description": "Full list of tag IDs to set. Use an empty array to clear all tags. Omit to leave unchanged."
+     }
+    },
+    "required": [
+     "id"
+    ],
+    "additionalProperties": false
+   }
+  },
+  {
+   "name": "create_transaction",
+   "description": "Creates a new transaction on one of the user's accounts.\n\nUse this to record a transaction the app cannot see on its own — a\nmanual account, an off-platform payment, a cash transaction, or a line\nfrom a statement export. It writes through the same Entry + Transaction\npath the app's own create endpoint uses, so balance recalculation and\nprovider-sync protection behave exactly as they do for a transaction\nentered by hand.\n\nAmount sign convention (matches the rest of the app):\n  - negative amount = income / money in\n  - positive  amount = expense / money out\nYou may instead pass a positive magnitude plus `type` (\"income\" or\n\"expense\"); the sign is then derived from `type`. If you pass neither\na sign nor a `type`, the amount is stored exactly as given.\n\nIdempotency: if you pass `external_id` (and optionally `source`,\ndefaulting to \"mcp\"), a repeat call with the same account + source +\nexternal_id returns the existing transaction instead of creating a\nduplicate. This makes batch imports safe to retry.\n\nThe account must be one the user can write to (owner or full-control\nshare). Related ids (category, merchant, tags) must belong to the\nuser's family.\n\nExample:\n\n```\ncreate_transaction({\n  account_id: \"abc123-...\",\n  date: \"2026-09-11\",\n  amount: 2194.15,\n  type: \"expense\",\n  name: \"Roche\",\n  category_id: \"def456-...\"\n})\n```\n",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "account_id": {
+      "type": "string",
+      "description": "UUID of the account to record the transaction on. The user must be able to write to it (owner or full-control share)."
+     },
+     "date": {
+      "type": "string",
+      "description": "ISO 8601 date (YYYY-MM-DD) of the transaction."
+     },
+     "amount": {
+      "type": "number",
+      "description": "Transaction amount in the account's currency. Negative = income (money in), positive = expense (money out). If `type` is also given, `type` decides the sign and the magnitude of `amount` is used."
+     },
+     "name": {
+      "type": "string",
+      "description": "Transaction name / payee / description."
+     },
+     "type": {
+      "type": "string",
+      "enum": [
+       "income",
+       "expense",
+       "inflow",
+       "outflow"
+      ],
+      "description": "Optional. Derives the amount sign: income/inflow -> negative, expense/outflow -> positive. Omit to store `amount` as given."
+     },
+     "currency": {
+      "type": "string",
+      "description": "ISO 4217 currency code. Defaults to the account's currency."
+     },
+     "notes": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "description": "Optional notes. Use null to store an empty note."
+     },
+     "category_id": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "description": "Category ID from get_categories. Must belong to the user's family."
+     },
+     "merchant_id": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "description": "Merchant ID available to the family. Must be a valid merchant id."
+     },
+     "tag_ids": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "description": "Tag IDs from get_tags. Must belong to the user's family."
+     },
+     "external_id": {
+      "type": "string",
+      "description": "Optional stable external identifier (e.g. a row id from a statement export). With `source`, makes the call idempotent."
+     },
+     "source": {
+      "type": "string",
+      "description": "Optional provenance label paired with external_id (defaults to \"mcp\")."
+     },
+     "user_modified": {
+      "type": "boolean",
+      "description": "If true, mark the transaction user-modified so a later provider sync will not overwrite it (defaults to false)."
+     }
+    },
+    "required": [
+     "account_id",
+     "date",
+     "amount",
+     "name"
+    ],
+    "additionalProperties": false
+   }
+  },
+  {
+   "name": "get_transfer_match_candidates",
+   "description": "Shows how a transaction can be matched as a transfer between the user's\nown accounts (e.g. a card payment, a loan repayment, a move to savings).\n\nReturns the transaction's current transfer, if any. A transfer with\nstatus \"pending\" is an auto-match Sure suggested that the user has not\nreviewed yet; confirm or reject it with review_transfer.\n\nOtherwise returns candidate transactions in other accounts: opposite\ndirection, matching amount, within 30 days. `previously_rejected` marks a\npairing the user already rejected, so ask before matching it.\n\nUse match_transfer to link the transaction with a candidate, or with\nan account that has no matching transaction (e.g. a manual loan account).\n",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "transaction_id": {
+      "type": "string",
+      "description": "Transaction ID from get_transactions."
+     }
+    },
+    "required": [
+     "transaction_id"
+    ],
+    "additionalProperties": false
+   }
+  },
+  {
+   "name": "match_transfer",
+   "description": "Marks a transaction as a transfer between the user's own accounts, so it\nstops counting as income or spending and moves the other account's\nbalance. Payments to loans and credit cards still count in budgets.\n\nPass exactly one of:\n- counterpart_transaction_id: an existing transaction to pair with,\n  from get_transfer_match_candidates.\n- target_account_id: an account (from get_accounts) with no matching\n  transaction; a counterpart transaction is created there.\n\nPass dry_run: true to see what would happen without changing anything.\n\nReturns already_linked (with the transfer id) if either transaction is\nalready in a transfer. If the pair you asked for is already a pending\nauto-match, returns pending_match: confirm it with review_transfer\n(action \"confirm\"). For a pending auto-match with a different\ncounterpart, reject it with review_transfer first. Matching the same\nconfirmed pair again is a no-op.\n",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "transaction_id": {
+      "type": "string",
+      "description": "Transaction ID from get_transactions."
+     },
+     "counterpart_transaction_id": {
+      "type": "string",
+      "description": "Existing opposite transaction to pair with, from get_transfer_match_candidates. Omit when passing target_account_id."
+     },
+     "target_account_id": {
+      "type": "string",
+      "description": "Account to create the counterpart transaction in, from get_accounts. Omit when passing counterpart_transaction_id."
+     },
+     "dry_run": {
+      "type": "boolean",
+      "description": "Describe the change without making it. Defaults to false."
+     }
+    },
+    "required": [
+     "transaction_id"
+    ],
+    "additionalProperties": false
+   }
+  },
+  {
+   "name": "review_transfer",
+   "description": "Confirms or rejects a transfer that Sure auto-matched and the user has\nnot reviewed yet (status \"pending\" in get_transfer_match_candidates).\n\nconfirm keeps the match. reject unlinks the two transactions and stops\nauto-match from suggesting that pairing again.\n\nOnly pending transfers can be reviewed. Both accounts must be writable.\n",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "transfer_id": {
+      "type": "string",
+      "description": "Transfer ID from get_transfer_match_candidates."
+     },
+     "action": {
+      "type": "string",
+      "enum": [
+       "confirm",
+       "reject"
+      ],
+      "description": "confirm or reject."
+     }
+    },
+    "required": [
+     "transfer_id",
+     "action"
+    ],
+    "additionalProperties": false
+   }
+  },
+  {
+   "name": "update_budget",
+   "description": "Updates the user's monthly budget: total budgeted spending, expected income,\nand/or per-category budgeted amounts.\n\nCall get_budget first to see current amounts and exact category names.\nAmounts are plain non-negative numbers in the family's currency. Only the\nfields and categories you pass are changed. Setting a subcategory's amount\nkeeps its parent's total in sync automatically. The \"Uncategorized\" bucket\ncannot be set directly — it is the unallocated remainder of total budgeted\nspending.\n\nParameters:\n- `month` (optional): \"YYYY-MM\" or \"MMM-YYYY\". Defaults to the current month.\n- `budgeted_spending` (optional): total planned spending for the month.\n- `expected_income` (optional): expected income for the month.\n- `categories` (optional): array of { category: <name or id>, amount: <number> }.\n\nAt least one of budgeted_spending, expected_income, or categories is required.\n\nExample (set the total and two category allocations for August 2026):\n\n```\nupdate_budget({\n  month: \"2026-08\",\n  budgeted_spending: 6500,\n  categories: [\n    { category: \"Groceries\", amount: 900 },\n    { category: \"Dining Out\", amount: 250 }\n  ]\n})\n```\n",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "month": {
+      "type": "string",
+      "description": "Target month in YYYY-MM or MMM-YYYY format. Defaults to the current month."
+     },
+     "budgeted_spending": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Total planned spending for the month, in the family currency."
+     },
+     "expected_income": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Expected income for the month, in the family currency."
+     },
+     "categories": {
+      "type": "array",
+      "description": "Per-category budget allocations to set.",
+      "items": {
+       "type": "object",
+       "properties": {
+        "category": {
+         "type": "string",
+         "description": "Category name (exact match, case-insensitive) or category id (use get_categories)."
+        },
+        "amount": {
+         "type": "number",
+         "minimum": 0,
+         "description": "New budgeted amount for this category."
+        }
+       },
+       "required": [
+        "category",
+        "amount"
+       ],
+       "additionalProperties": false
+      }
+     }
+    },
+    "required": [],
+    "additionalProperties": false
+   }
+  },
+  {
+   "name": "upload_account_statement",
+   "description": "Store a statement document (PDF, CSV or XLSX) in the family's Statement Vault,\nthe canonical archive of primary-source financial documents.\n\nThe vault keeps the original bytes and indexes them by SHA-256, so uploading\nthe same file twice is safe: the existing statement is returned with\n`duplicate: true` and nothing new is created.\n\nOn upload the vault reads the document's period, institution and account\nhints, and proposes a matching account with a confidence score. It does NOT\nlink the statement to that account — linking is a human decision made in\nSettings -> Statement Vault. Report the suggestion; don't claim the link.\n\nProvide the file as base64 in `content_base64`. Maximum size is\n25 MB.\n\nExample:\n\n```\nupload_account_statement({\n  filename: \"private-bank_2026-03-31_monthly-statement.pdf\",\n  content_base64: \"JVBERi0xLjcK...\"\n})\n```\n",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "filename": {
+      "type": "string",
+      "description": "Filename including extension. Must be one of: .pdf, .csv, .xlsx."
+     },
+     "content_base64": {
+      "type": "string",
+      "description": "The document's raw bytes, base64-encoded."
+     },
+     "account_id": {
+      "type": "string",
+      "description": "Optional account UUID to link the statement to on upload. Only pass this when the user has told you which account the document belongs to — otherwise omit it and let the vault suggest a match for the user to confirm."
+     }
+    },
+    "required": [
+     "filename",
+     "content_base64"
+    ],
+    "additionalProperties": false
+   }
+  },
+  {
+   "name": "list_account_statements",
+   "description": "List documents in the family's Statement Vault with their identity and\nprovenance: SHA-256, filename, statement period, linked account, and\nreview status.\n\nUse this to answer \"which statements do we hold?\", to find the document\nbacking a figure, to check whether a file is already archived (filter by\n`content_sha256`), or to work the review queue (filter by\n`review_status: \"unmatched\"` for documents awaiting a human's account\ndecision).\n\nThis returns document identity, not document contents. To search inside\nuploaded documents use `search_family_files`; to fetch one statement's\nreconciliation figures and a download link use `get_account_statement`.\n\nThere is no cursor or offset. `has_more: true` means the result was\ntruncated — raise `limit` (up to 100) or narrow the filters to see\nthe rest; paging forward is not possible.\n\nExample:\n\n```\nlist_account_statements({\n  review_status: \"unmatched\",\n  overlapping_from: \"2026-01-01\"\n})\n```\n",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "account_id": {
+      "type": "string",
+      "description": "Only statements linked to this account UUID."
+     },
+     "review_status": {
+      "type": "string",
+      "enum": [
+       "unmatched",
+       "linked",
+       "rejected"
+      ],
+      "description": "unmatched = awaiting a human account decision, linked = attached to an account, rejected = the suggested match was declined."
+     },
+     "content_sha256": {
+      "type": "string",
+      "description": "Look up a specific document by the SHA-256 of its contents (hex; case-insensitive). Use this to check whether a file is already archived."
+     },
+     "overlapping_from": {
+      "type": "string",
+      "description": "ISO 8601 date (YYYY-MM-DD). Only statements whose period overlaps this date or later, i.e. whose period ENDS on or after it."
+     },
+     "overlapping_until": {
+      "type": "string",
+      "description": "ISO 8601 date (YYYY-MM-DD). Only statements whose period overlaps this date or earlier, i.e. whose period STARTS on or before it."
+     },
+     "limit": {
+      "type": "integer",
+      "description": "Maximum statements to return (default 25, max 100)."
+     }
+    },
+    "required": [],
+    "additionalProperties": false
+   }
+  },
+  {
+   "name": "get_account_statement",
+   "description": "Fetch one Statement Vault document by ID: its identity (SHA-256, filename,\nperiod), any balances recorded for it, and reconciliation checks against\nthe ledger.\n\nIMPORTANT — reconciliation is usually empty, and its absence means nothing.\nThe checks only exist once a human has typed the statement's opening and\nclosing balances into the Statement Vault UI. Nothing extracts them from\nthe document, so a statement you uploaded through `upload_account_statement`\ncomes back with `reconciliation_checks: []` and\n`reconciliation_status: \"unavailable\"`. That is \"nobody has entered the\nfigures\", NOT \"the document agrees with the ledger\". Never report an\nunreconciled statement as verified.\n\nWhen the balances have been entered, each check compares that figure\nagainst the account's recorded balance:\n\n- `opening_balance` / `closing_balance` — the statement's figure vs the ledger's\n- `period_movement` — the change across the period, both sides\n\nEach reports `matched` or `mismatched` (tolerance: 0.01). A mismatch means\nthe ledger and the document disagree — report it, and do not paper over it\nby adjusting the number to fit. Note this is ledger agreement only: nothing\nhere verifies that the document's own line items sum to its printed total.\nThat parse-integrity check belongs to whatever extracted the figures.\n\nThis returns no bytes and no link, and there is no way around it: Sure\nserves stored files only to a signed-in browser session, which you do not\nhave. `search_family_files` is not a fallback either — statements\narchived through `upload_account_statement` never enter the document\nsearch index, so it cannot see them.\n\nA statement here is metadata to you: identity, period, account, and\nreconciliation. If you need to read one, keep your own copy of the file\nwhen you archive it, or ask the user to open it in\nSettings -> Statement Vault.\n\nExample:\n\n```\nget_account_statement({ statement_id: \"abc123-def456\" })\n```\n",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "statement_id": {
+      "type": "string",
+      "description": "UUID of the statement, as returned by list_account_statements or upload_account_statement."
+     }
+    },
+    "required": [
+     "statement_id"
+    ],
+    "additionalProperties": false
+   }
+  },
+  {
+   "name": "get_statement_coverage",
+   "description": "Report, month by month, which statements the family actually holds for an\naccount in a given year — the document-coverage map behind the numbers.\n\nEach month comes back with one status:\n\n- `covered` — a linked statement covers the month. This means a DOCUMENT\n  EXISTS, not that it agrees with the ledger: most statements have no\n  balances entered, so there is nothing to reconcile and they still count\n  as covered. Check `reconciliation_status` on the month before saying a\n  month is verified.\n- `mismatched` — a statement covers it, but its balances disagree with the ledger\n- `missing` — no statement on record; the month's figures have no document behind them\n- `ambiguous` — a statement was suggested for this account but nobody has confirmed the link\n- `duplicate` — two or more linked statements overlap the same month\n- `not_expected` — outside the account's expected statement range\n\nEach covered month also carries `reconciliation_status`: `matched` when\nevery statement in it reconciles against the ledger, `mismatched` when one\ndisagrees, and `unavailable` when nobody has entered the balances — which\nis the common case.\n\nUse it before asserting anything about a period: \"no statement on record\"\nis a legitimate and necessary answer, and is very different from \"the\nbalance was zero\". Use it to tell the user exactly which documents to go\nfind.\n\nExample:\n\n```\nget_statement_coverage({ account_id: \"abc123-def456\", year: 2026 })\n```\n",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "account_id": {
+      "type": "string",
+      "description": "UUID of the account to report coverage for."
+     },
+     "year": {
+      "type": "integer",
+      "description": "Calendar year. Defaults to the most recent year with expected statements."
+     }
+    },
+    "required": [
+     "account_id"
+    ],
+    "additionalProperties": false
+   }
+  },
+  {
+   "name": "record_valuation",
+   "description": "Record the value of an account on a given date, with a citation for where\nthe number came from.\n\nUse this for holdings the app cannot value on its own — property,\noff-bank positions, private company stakes, collectibles — and to correct\na manual account's balance from a primary-source document.\n\nThe `source` citation is required and is checked against this grammar:\n\n    [\"estimated: \"] citation [\" (grade: A|B|C)\"]\n\n- `estimated: ` prefix — the value was interpolated or proxied, not read\n  off a document. Estimates must carry a grade.\n- grade `A` — an official document for that exact date (statement, filed\n  return, capital account); `B` — derived with a document; `C` — a proxy\n  or assumption, i.e. a standing TODO to re-derive from the real source.\n\nExamples of valid citations:\n\n    \"Private bank statement 2026-03-31, securities subtotal (grade: A)\"\n    \"estimated: linear interpolation over 2024-08 / 2024-12 anchors (grade: C)\"\n\nIf you do not have a document to cite, do not invent one and do not call\nthis function — ask the user for the source. A value with no provenance\nis worse than a missing value, because it looks authoritative.\n\nRecording a valuation on a date that already has one replaces it. The\ncitation is stored in the entry's notes; any note a person wrote there is\npreserved and the new citation appended below it.\n\nExample:\n\n```\nrecord_valuation({\n  account_id: \"abc123-def456\",\n  date: \"2026-03-31\",\n  amount: 412500.00,\n  source: \"Appraisal report 2026-03-12 by {firm} (grade: A)\"\n})\n```\n",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "account_id": {
+      "type": "string",
+      "description": "UUID of the account to value. The user must have write access to it."
+     },
+     "date": {
+      "type": "string",
+      "description": "ISO 8601 date (YYYY-MM-DD) the value applies to. For a period-end value, use the last day of the period."
+     },
+     "amount": {
+      "type": "number",
+      "description": "The account's value on that date, in the account's own currency."
+     },
+     "source": {
+      "type": "string",
+      "description": "Required citation naming the document this value came from, in the grammar: [\"estimated: \"] citation [\" (grade: A|B|C)\"]."
+     }
+    },
+    "required": [
+     "account_id",
+     "date",
+     "amount",
+     "source"
+    ],
+    "additionalProperties": false
+   }
+  },
+  {
+   "name": "get_valuations",
+   "description": "Lists recorded account valuations (reconciliations and anchors), newest first.\nEach entry includes the provenance citation stored in its notes. Use this to\naudit what record_valuation has written, find dates that already carry a\nvalue, or trace where a balance number came from.\n",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "account_id": {
+      "type": "string",
+      "description": "Only valuations for this account UUID (from get_accounts)"
+     },
+     "start_date": {
+      "type": "string",
+      "description": "Only valuations on or after this date (YYYY-MM-DD)"
+     },
+     "end_date": {
+      "type": "string",
+      "description": "Only valuations on or before this date (YYYY-MM-DD)"
+     },
+     "page": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Page number (defaults to 1)"
+     }
+    },
+    "required": [],
+    "additionalProperties": false
+   }
+  },
+  {
+   "name": "get_insights",
+   "description": "Reads the family's proactive insights feed: typed observations like spending\nanomalies, cash-flow warnings, subscription audits, savings-rate changes and\nnet-worth milestones, generated nightly with pre-computed numbers in\n`metadata`.\n\nUse this to answer \"anything I should know about my finances?\" or to ground\nanalysis in signals the app has already detected. Read-only: it does not\nmark insights read or acknowledged.\n",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "insight_type": {
+      "type": "string",
+      "enum": [
+       "spending_anomaly",
+       "cash_flow_warning",
+       "net_worth_milestone",
+       "subscription_audit",
+       "savings_rate_change",
+       "idle_cash",
+       "budget_at_risk",
+       "budget_on_track",
+       "maintained_goal_depleted",
+       "bill_not_covered",
+       "loan_payment_change",
+       "bank_fees",
+       "fixed_commitments_ratio"
+      ],
+      "description": "Only return insights of this type"
+     },
+     "include_acknowledged": {
+      "type": "boolean",
+      "description": "Include insights the user has already acknowledged (defaults to false)"
+     },
+     "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50,
+      "description": "Max results (defaults to 10)"
+     }
+    },
+    "required": [],
+    "additionalProperties": false
+   }
+  },
+  {
+   "name": "get_bills",
+   "description": "Get the user's bills, subscriptions and other recurring obligations, each with its\ncurrent occurrence's payment state.\n\nKey concepts:\n- status is the series lifecycle: \"active\" (default), \"suggested\" (detected from\n  bank data, awaiting the user's confirmation -- not yet a real bill),\n  \"paused\" (set aside by the user), \"ended\" (dismissed or finished), \"all\".\n- payment_state filters on the CURRENT occurrence instead: \"overdue\", \"due\",\n  \"upcoming\", \"partial\" (partly paid), \"paid\". Nobody is paying a paused or ended\n  bill, so its unpaid occurrence is never \"overdue\" or \"due\"; its state reads the\n  bill's status instead.\n- bill_type \"income\" is a declared income schedule (paycheck), not an obligation.\n  Amounts are always positive magnitudes; bill_type carries the direction.\n- totals exclude income and transfers (a transfer moves money, it is not spend),\n  and normalize each bill to a monthly equivalent whatever its cadence.\n\nUse get_bill_details for one bill's full history and configuration.\n",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "status": {
+      "type": "string",
+      "enum": [
+       "active",
+       "suggested",
+       "paused",
+       "ended",
+       "all"
+      ],
+      "description": "Series lifecycle filter. Defaults to active."
+     },
+     "payment_state": {
+      "type": "string",
+      "enum": [
+       "overdue",
+       "due",
+       "upcoming",
+       "partial",
+       "paid"
+      ],
+      "description": "Filter by the current occurrence's payment state (applied after the status filter)."
+     },
+     "bill_type": {
+      "type": "string",
+      "enum": [
+       "bill",
+       "subscription",
+       "installment",
+       "income",
+       "transfer",
+       "other"
+      ],
+      "description": "Filter by kind of recurring obligation."
+     },
+     "search": {
+      "type": "string",
+      "description": "Substring match on the bill or merchant name."
+     },
+     "due_within_days": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 365,
+      "description": "Only bills whose next due date falls within this many days."
+     }
+    },
+    "required": [],
+    "additionalProperties": false
+   }
+  },
+  {
+   "name": "get_bill_details",
+   "description": "Get one bill's complete story: full configuration, every open occurrence, the last\n12 settled occurrences with their payments, upcoming due dates, price-change\nhistory, and cost analytics.\n\nAnalytics are computed from confirmed payments on settled occurrences only, never\nfrom estimates, and are null when nothing has been paid yet. The one figure that is\nnot payment-derived says so in its name: annualized_declared is the amount on the\nbill times its cadence, while annualized_cost follows what has actually been paid.\nWhere they disagree, annualized_cost is what the bill is costing.\n\nhistory is capped at the last 12 settled cycles and price_changes at\n24 months. history_window and price_change_window report\nthe real totals, so do not sum the rows and present the result as a lifetime figure.\n\nbill_id must be the exact id returned by get_bills.\n",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "bill_id": {
+      "type": "string",
+      "description": "The bill's id, exactly as returned by get_bills."
+     }
+    },
+    "required": [
+     "bill_id"
+    ],
+    "additionalProperties": false
+   }
+  },
+  {
+   "name": "get_paycheck_plan",
+   "description": "Get the user's income plan: time sliced into pay periods by their declared income\nschedule, with each period showing what is due before the next payday, what must\nstay reserved for bigger bills due later, and what is genuinely safe to spend\n(income - due - reserved).\n\nKey concepts:\n- Only income the user declared defines paydays. Detected bank inflows never do.\n- A \"bridge\" period is the window between today and the next payday: nothing\n  arrives in it, so what it needs must come from cash already in hand.\n- \"reserved\" is the part of a later bill that its own paycheck cannot cover,\n  set aside out of an earlier one -- rent that outgrows one paycheck reserves\n  the difference from the paychecks just before it. A bill its own paycheck\n  covers reserves nothing.\n- A \"short\" period's obligations exceed its income by \"shortfall\".\n\nThis answers \"can I afford X before my next paycheck\" and \"which paycheck does\nthis bill come out of\".\n",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "periods_limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 6,
+      "description": "How many pay periods to plan (default 3)."
+     }
+    },
+    "required": [],
+    "additionalProperties": false
+   }
+  },
+  {
+   "name": "get_bill_audit",
+   "description": "Audit the user's bills and subscriptions and return the facts a review needs:\npossible duplicate bills, recent price changes, trials about to convert,\nupcoming renewals, bills overdue by at least one whole billing cycle, paused\nbills still carrying unpaid occurrences, detections awaiting the user's\nconfirmation, and recurring charge patterns the user has not declared yet.\n\nEvery section is computed deterministically from the user's data; narrate and\nprioritize the findings rather than recomputing them. Duplicate detection is\ndeliberately strict (same name, amount and due day), so two subscription tiers\nto one merchant are never flagged as duplicates. Propose specific fixes and ask\nbefore changing anything.\n",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "lookback_months": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 24,
+      "description": "How far back to report price changes (default 12 months)."
+     }
+    },
+    "required": [],
+    "additionalProperties": false
+   }
+  },
+  {
+   "name": "create_bill",
+   "description": "Create a bill, subscription, installment plan or income schedule for the user.\n\nRules:\n- amount is always a positive magnitude; set is_income true for income and the\n  app derives the sign. Never pass a negative amount.\n- account_name must exactly match a name returned by get_accounts. Omit it to\n  create the bill without an account.\n- category_name must exactly match a name returned by get_categories.\n- first_due_on seeds the schedule: its day of month (or weekday for weekly\n  cadences) becomes the recurring due day. frequency \"once\" is a single\n  occurrence on first_due_on and does not repeat.\n- Transfers between accounts cannot be created here.\n\nConfirm the details with the user before calling this.\n",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "name": {
+      "type": "string",
+      "description": "What the user calls this bill."
+     },
+     "amount": {
+      "type": "number",
+      "minimum": 0.01,
+      "description": "Positive magnitude per occurrence."
+     },
+     "first_due_on": {
+      "type": "string",
+      "description": "Next due date, YYYY-MM-DD."
+     },
+     "frequency": {
+      "type": "string",
+      "enum": [
+       "once",
+       "monthly",
+       "weekly",
+       "biweekly",
+       "semimonthly",
+       "quarterly",
+       "semiannual",
+       "annual"
+      ],
+      "description": "Cadence (default monthly)."
+     },
+     "is_income": {
+      "type": "boolean",
+      "description": "True for a paycheck/income schedule."
+     },
+     "bill_type": {
+      "type": "string",
+      "enum": [
+       "bill",
+       "subscription",
+       "installment"
+      ],
+      "description": "Kind of obligation (ignored for income)."
+     },
+     "account_name": {
+      "type": "string",
+      "description": "Exact account name from get_accounts."
+     },
+     "category_name": {
+      "type": "string",
+      "description": "Exact category name from get_categories."
+     },
+     "autopay": {
+      "type": "boolean"
+     },
+     "payment_url": {
+      "type": "string",
+      "description": "Where this bill gets paid."
+     },
+     "notes": {
+      "type": "string"
+     },
+     "bank_reference": {
+      "type": "string",
+      "description": "A stable token from the bank's payment note (Verwendungszweck) for this bill, e.g. a contract or customer number. A payment on the bill's account whose note contains it matches this bill, whatever the amount or date, unless the bill is bound to a merchant and the payment carries a different one. Needs an account; not for income. Use something distinctive, at least 3 characters."
+     },
+     "reference_only": {
+      "type": "boolean",
+      "description": "With a bank_reference set: match payments by that reference alone and ignore the bill's name and merchant. Default false; has no effect without a reference."
+     }
+    },
+    "required": [
+     "name",
+     "amount",
+     "first_due_on"
+    ],
+    "additionalProperties": false
+   }
+  },
+  {
+   "name": "update_bill",
+   "description": "Update one bill's configuration. Only pass the fields being changed.\n\nRules:\n- amount is a positive magnitude; the bill keeps its own direction. An amount\n  change applies from today forward -- occurrences already due keep the old\n  figure, so a rent raise never restates last month's unpaid rent.\n- account_name / category_name must exactly match names from get_accounts /\n  get_categories. Pass category_name \"Uncategorized\" to clear the category.\n- Changing the schedule (frequency / due day) pins it: automatic detection\n  will respect it as the user's intent from then on.\n- status \"paused\" sets the bill aside (no new occurrences); \"active\" resumes it.\n- bill_type can move between bill, subscription and installment only.\n\nConfirm the change with the user before calling this.\n",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "bill_id": {
+      "type": "string",
+      "description": "The bill's id, exactly as returned by get_bills."
+     },
+     "name": {
+      "type": "string"
+     },
+     "amount": {
+      "type": "number",
+      "minimum": 0.01,
+      "description": "New positive magnitude; applies forward only."
+     },
+     "account_name": {
+      "type": "string",
+      "description": "Exact account name from get_accounts."
+     },
+     "category_name": {
+      "type": "string",
+      "description": "Exact category name, or \"Uncategorized\" to clear."
+     },
+     "bill_type": {
+      "type": "string",
+      "enum": [
+       "bill",
+       "subscription",
+       "installment"
+      ]
+     },
+     "status": {
+      "type": "string",
+      "enum": [
+       "active",
+       "paused"
+      ]
+     },
+     "frequency": {
+      "type": "string",
+      "enum": [
+       "once",
+       "monthly",
+       "weekly",
+       "biweekly",
+       "semimonthly",
+       "quarterly",
+       "semiannual",
+       "annual"
+      ],
+      "description": "New cadence. once is a single occurrence on the bill's current due date. Combine other cadences with due_day_of_month / weekday / month_of_year as needed."
+     },
+     "due_day_of_month": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 31
+     },
+     "weekday": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 6,
+      "description": "0 = Sunday."
+     },
+     "month_of_year": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 12
+     },
+     "autopay": {
+      "type": "boolean"
+     },
+     "payment_url": {
+      "type": "string"
+     },
+     "notes": {
+      "type": "string"
+     },
+     "bank_reference": {
+      "type": "string",
+      "description": "A stable token from the bank's payment note (Verwendungszweck) for this bill, e.g. a contract or customer number. A payment on the bill's account whose note contains it matches this bill, whatever the amount or date, unless the bill is bound to a merchant and the payment carries a different one. Needs an account; not for income. Use something distinctive, at least 3 characters. Empty string clears it."
+     },
+     "reference_only": {
+      "type": "boolean",
+      "description": "With a bank_reference set: match payments by that reference alone and ignore the bill's name and merchant. Default false; has no effect without a reference."
+     },
+     "renews_on": {
+      "type": "string",
+      "description": "YYYY-MM-DD"
+     },
+     "trial_ends_on": {
+      "type": "string",
+      "description": "YYYY-MM-DD"
+     }
+    },
+    "required": [
+     "bill_id"
+    ],
+    "additionalProperties": false
+   }
+  },
+  {
+   "name": "record_bill_payment",
+   "description": "Record a payment against a bill's open occurrence, or settle it in full.\n\n- Omit amount to settle the occurrence completely (the remainder is recorded\n  as a manual payment with no transaction attached).\n- Pass amount for a partial payment; the occurrence stays open until payments\n  cover the expected amount.\n- occurrence_due_on picks a specific open occurrence by its due date; omitted,\n  the current (earliest open) occurrence is used.\n- Linking a payment to a specific bank transaction is not possible here: the\n  app's matching engine and its review queue own that, so suggest the user\n  confirms matches on the Bills page instead.\n\nConfirm with the user before recording anything.\n",
+   "input_schema": {
+    "type": "object",
+    "properties": {
+     "bill_id": {
+      "type": "string",
+      "description": "The bill's id, exactly as returned by get_bills."
+     },
+     "occurrence_due_on": {
+      "type": "string",
+      "description": "Due date (YYYY-MM-DD) of the open occurrence to pay. Defaults to the current one."
+     },
+     "amount": {
+      "type": "number",
+      "minimum": 0.01,
+      "description": "Partial payment magnitude. Omit to settle in full."
+     },
+     "paid_on": {
+      "type": "string",
+      "description": "When it was paid, YYYY-MM-DD. Defaults to today."
+     }
+    },
+    "required": [
+     "bill_id"
+    ],
+    "additionalProperties": false
+   }
+  },
+  {
+   "name": "memoria_anotar",
+   "strict": true,
+   "description": "Guarda una nota nueva y breve en tu memoria viva sobre esta persona (hecho, preferencia, límite, compromiso o puntero a algo importante que ocurrió). Se refleja de inmediato en esta misma sesión y en llamadas futuras. Incluye en `referencia` una pista corta de cuándo/dónde salió (ej. '29 nov · Payly') para saber qué buscar después con buscar_pasado. Si lo nuevo contradice o deja sin efecto una nota vigente, corrígela con memoria_corregir o revócala con memoria_revocar en esta misma llamada, en vez de dejar las dos.",
+   "input_schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "tema",
+     "texto",
+     "referencia"
+    ],
+    "properties": {
+     "tema": {
+      "type": "string",
+      "description": "Etiqueta corta (ej. ahorro, limites, preferencias, estilo, compromisos)."
+     },
+     "texto": {
+      "type": "string",
+      "description": "Nota concreta y breve (máx. 360 caracteres)."
+     },
+     "referencia": {
+      "type": "string",
+      "description": "Pista corta al registro real (ej. '29 nov · ahorro Payly') o vacío si no aplica."
+     }
+    }
+   }
+  },
+  {
+   "name": "memoria_corregir",
+   "strict": true,
+   "description": "Actualiza una nota existente en tu memoria viva cuando un dato o preferencia cambia. Reemplaza el texto vigente y conserva el cambio en el registro de auditoría.",
+   "input_schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "id",
+     "texto",
+     "referencia"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "description": "Identificador exacto de la nota (ej. n01)."
+     },
+     "texto": {
+      "type": "string",
+      "description": "Nuevo texto vigente (máx. 360 caracteres)."
+     },
+     "referencia": {
+      "type": "string",
+      "description": "Pista corta de la corrección (ej. '1 dic · cambió de viernes a lunes')."
+     }
+    }
+   }
+  },
+  {
+   "name": "memoria_revocar",
+   "strict": true,
+   "description": "Marca una nota existente como revocada cuando ya no aplica o la persona pidió dejar de considerar ese tema (ej. un límite o preferencia cancelada). Queda un registro breve de por qué se revocó para no repetir el error.",
+   "input_schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "id",
+     "motivo"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "description": "Identificador exacto de la nota a revocar (ej. n02)."
+     },
+     "motivo": {
+      "type": "string",
+      "description": "Razón breve de la revocación (ej. 'Leo pidió no volver a hablar de impuestos')."
+     }
+    }
+   }
+  },
+  {
+   "name": "memoria_archivar",
+   "strict": true,
+   "description": "Pasa una nota vigente del bloque a tu archivo, como una página con título. Deja de ocupar el bloque y ya no la ves en cada llamada: queda su título en el índice y la abres con archivo_abrir cuando el tema salga. Úsalo para hacer espacio con lo que no necesitas tener presente siempre.",
+   "input_schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "id",
+     "titulo"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "description": "La nota a archivar (ej. n07)."
+     },
+     "titulo": {
+      "type": "string",
+      "description": "Título corto de la página, para encontrarla después."
+     }
+    }
+   }
+  },
+  {
+   "name": "archivo_escribir",
+   "strict": true,
+   "description": "Escribe una página de tu archivo: algo que vale guardar con detalle pero no ver siempre (un plan, el historial de un tema, cómo se hace algo con esta persona). Con un id existente la reemplaza; con id vacío crea una nueva. Máximo 2000 caracteres por página.",
+   "input_schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "id",
+     "titulo",
+     "texto"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "description": "Id de la página a reemplazar (ej. a03), o vacío para una nueva."
+     },
+     "titulo": {
+      "type": "string",
+      "description": "Título corto."
+     },
+     "texto": {
+      "type": "string",
+      "description": "El contenido completo de la página."
+     }
+    }
+   }
+  },
+  {
+   "name": "archivo_borrar",
+   "strict": true,
+   "description": "Quita una página de tu archivo cuando ya no sirve o resultó falsa. Queda en el registro por qué.",
+   "input_schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "id",
+     "motivo"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "description": "La página (ej. a03)."
+     },
+     "motivo": {
+      "type": "string",
+      "description": "Por qué se quita."
+     }
+    }
+   }
+  },
+  {
+   "name": "perfil_escribir",
+   "strict": true,
+   "description": "Reemplaza tu perfil de esta persona: quién es, lo estable de su vida, cómo le gusta que le hables. Siempre a la vista, aparte de las notas. Máximo 1500 caracteres; uno más largo no se guarda y se te avisa.",
+   "input_schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "texto"
+    ],
+    "properties": {
+     "texto": {
+      "type": "string",
+      "description": "El perfil completo, como debe quedar."
+     }
+    }
+   }
+  },
+  {
+   "name": "archivo_abrir",
+   "strict": true,
+   "description": "Abre una página de tu archivo y te la muestra completa en esta llamada. Acepta el id (ej. a03) o palabras: busca en títulos y textos, también en las páginas que ya no salen en el índice por llevar 30 días sin usarse.",
+   "input_schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "consulta"
+    ],
+    "properties": {
+     "consulta": {
+      "type": "string",
+      "description": "El id de la página o palabras para buscarla."
+     }
+    }
+   }
+  },
+  {
+   "name": "buscar_pasado",
+   "strict": true,
+   "description": "Busca por palabras en el registro crudo de esta conversación anterior a la ventana visible (mensajes de la persona, tus respuestas y avisos de la aplicación). No busca en tus notas sino en lo que ocurrió de verdad. Devuelve hasta 8 fragmentos ordenados por relevancia, cada uno con su fecha.",
+   "input_schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "consulta"
+    ],
+    "properties": {
+     "consulta": {
+      "type": "string",
+      "description": "Palabras clave a buscar en la conversación anterior."
+     }
+    }
+   }
+  }
+ ]
+}
